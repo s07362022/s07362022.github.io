@@ -32,7 +32,6 @@ const itinerary = [
     "stats": [
       "黑門 → 古著 → 梅田",
       "住宿 ¥40,800",
-      "現地 ¥12,400–18,300／兩人",
       "御堂筋點燈到翌日 01:00"
     ],
     "stops": [
@@ -201,7 +200,6 @@ const itinerary = [
     "stats": [
       "08:00 出門",
       "住宿 ¥24,400",
-      "現地 ¥12,500–17,500／兩人",
       "14:00 左右離開清水寺一帶"
     ],
     "stops": [
@@ -314,7 +312,6 @@ const itinerary = [
     "stats": [
       "奈良日歸",
       "住宿 ¥15,600",
-      "現地 ¥9,820–13,820／兩人",
       "近鐵往返 ¥2,720／兩人"
     ],
     "stops": [
@@ -425,8 +422,7 @@ const itinerary = [
     "summary": "09:30 難波出門，照大阪城天守與豐臣石垣館、HEP FIVE 摩天輪、HARUKAS 300、新世界通天閣走。梅北森林是順路加碼，晚餐吃八重勝。",
     "stats": [
       "09:30 出門",
-      "住宿 ¥13,200",
-      "現地 ¥17,460–19,960／兩人"
+      "住宿 ¥13,200"
     ],
     "stops": [
       {
@@ -540,8 +536,7 @@ const itinerary = [
     "summary": "09:00 難波出發。現地基本預算含一日門票與餐飲，Express Pass 視需要加購。",
     "stats": [
       "09:00 出門",
-      "住宿 ¥13,200",
-      "現地 ¥28,100–33,600／兩人"
+      "住宿 ¥13,200"
     ],
     "stops": [
       {
@@ -601,7 +596,6 @@ const itinerary = [
     "stats": [
       "APA 退房",
       "難波步行 3 站",
-      "現地 ¥6,000–9,840／兩人",
       "IT213"
     ],
     "stops": [
@@ -901,80 +895,27 @@ const lodgingCards = [
   }
 ];
 
-const budgetItems = [
-  {
-    "title": "12/31｜黑門、古著、展望台",
-    "cny": "¥12,400–18,300",
-    "twd": "兩人",
-    "note": "機場車 ¥1,940–3,340＋地鐵 ¥960＋藍天大樓 ¥4,000＋餐飲 ¥5,500–10,000。"
-  },
-  {
-    "title": "1/1｜京都",
-    "cny": "¥12,500–17,500",
-    "twd": "兩人",
-    "note": "京阪券及其他車資 ¥5,500–6,500（含轉乘預留）＋清水寺 ¥1,000＋餐飲 ¥6,000–10,000。"
-  },
-  {
-    "title": "1/2｜奈良與難波",
-    "cny": "¥9,820–13,820",
-    "twd": "兩人",
-    "note": "近鐵往返 ¥2,720＋東大寺 ¥1,600＋餐飲 ¥5,500–9,500。道頓堀搭船再加 ¥4,000。"
-  },
-  {
-    "title": "1/3｜大阪城、梅田、天王寺、新世界",
-    "cny": "¥17,460–19,960",
-    "twd": "兩人",
-    "note": "周遊卡 ¥7,000（地鐵、大阪城、HEP、通天閣）＋HARUKAS 預售 ¥3,960＋餐飲 ¥6,500–9,000。"
-  },
-  {
-    "title": "1/4｜環球影城",
-    "cny": "¥28,100–33,600",
-    "twd": "兩人",
-    "note": "阪神＋JR 約 ¥1,600＋兩張 Studio Pass 預留 ¥20,000–22,000＋餐飲 ¥6,500–10,000。Express Pass 另計。"
-  },
-  {
-    "title": "1/5｜難波、午餐與機場",
-    "cny": "¥6,000–9,840",
-    "twd": "兩人",
-    "note": "Rapi:t ¥2,820–3,340＋餐飲 ¥3,180–6,500。上午景點步行，午餐包含樂洛亭套餐估算。"
-  },
-  {
-    "title": "住宿｜五晚雙床一間",
-    "cny": "¥107,200",
-    "twd": "APA 官網 2026/11/30",
-    "note": "12/31 ¥40,800＋1/1 ¥24,400＋1/2 ¥15,600＋1/3 ¥13,200＋1/4 ¥13,200；可能的住宿稅另計。"
-  },
-  {
-    "title": "兩人當地基本費用合計",
-    "cny": "¥193,480–220,220",
-    "twd": "五晚住宿＋六天現地",
-    "note": "六天現地 ¥86,280–113,020。機票、託運、可能另收的住宿稅、夜船、Express Pass 及購物另計。若自費搭夜船，合計 ¥197,480–224,220。"
-  },
-  {
-    "title": "12/31 捷星 GK050｜去程機票與行李",
-    "cny": "NT$10,506 估算",
-    "twd": "兩位成人＋共一件 20 kg",
-    "note": "桃園 02:30 → 關西 06:00。Google Flights 2026/11/30 顯示兩人票價 NT$9,566。捷星 20 kg 暫按同航線近日期的 NT$940 預留，本班行李費待捷星結帳確認。"
-  },
-  {
-    "title": "1/5 虎航 IT213｜回程機票與行李",
-    "cny": "NT$12,724 估算",
-    "twd": "兩位成人＋共一件 20 kg",
-    "note": "關西 18:55 → 桃園 21:20。Google Flights 2026/11/30 顯示兩人票價 NT$11,679。虎航日本出發官網價目表，訂票同時加一份 20 kg 為 ¥5,000，約 NT$1,045。"
-  },
-  {
-    "title": "兩人機票與託運合計",
-    "cny": "NT$23,230 估算",
-    "twd": "每個方向共一件 20 kg",
-    "note": "兩段含稅票價參考 NT$21,245 ＋捷星行李預留 NT$940 ＋虎航行李約 NT$1,045。比價票價與航空公司費用表合算，最終應付以實際訂位結帳為準。"
-  },
-  {
-    "title": "兩人全旅程預算合計",
-    "cny": "NT$63,648–69,234",
-    "twd": "機票、託運、住宿、當地交通、門票與餐飲",
-    "note": "以臺灣銀行 2026/11/27 日圓即期賣出 1 JPY＝0.2089 TWD，當地 ¥193,480–220,220 約 NT$40,418–46,004，再加機票與託運估 NT$23,230。選位、刷卡匯差或手續費、夜船、購物、住宿稅及 USJ Express Pass 另計。"
-  }
-]
+// Two adults. Keep the selected transport and admission separate from food.
+const budgetDays = [
+  { date: "12/31", place: "大阪", transit: 2900, entry: [4000, 4000], food: [5500, 10000], detail: "南海空港急行 ¥1,940＋地鐵 ¥960。梅田藍天大樓 ¥4,000。" },
+  { date: "1/1", place: "京都", transit: 5480, entry: [1000, 1000], food: [6000, 10000], detail: "京阪券 ¥3,300＋大阪地鐵 ¥760＋JR ¥960＋市巴士 ¥460。清水寺 ¥1,000。" },
+  { date: "1/2", place: "奈良", transit: 2720, entry: [1600, 1600], food: [5500, 9500], detail: "近鐵來回 ¥2,720。東大寺大佛殿 ¥1,600。" },
+  { date: "1/3", place: "大阪周遊卡", transit: 0, entry: [10960, 10960], food: [6500, 9000], detail: "周遊卡 ¥7,000 含地鐵、大阪城、HEP FIVE 和通天閣一般展望台，另買 HARUKAS 前售 ¥3,960。" },
+  { date: "1/4", place: "環球影城", transit: 1600, entry: [20000, 22000], food: [6500, 10000], detail: "阪神＋JR 來回 ¥1,600。USJ 一日票先預留，依 1/4 結帳價。" },
+  { date: "1/5", place: "難波・關西機場", transit: 2820, entry: [0, 0], food: [3180, 6500], detail: "Rapi:t 數位票 ¥2,820，上午三站步行、免費入場。" }
+];
+
+const tripCosts = {
+  lodging: 107200,
+  // Google Flights quote and baggage estimate from Nov 30.
+  airfare: 23230,
+  yenToTwd: 0.2089
+};
+
+const yen = (value) => `¥${value.toLocaleString("en-US")}`;
+const twd = (value) => `NT$${value.toLocaleString("en-US")}`;
+const priceRange = ([low, high], format = yen) => low === high ? format(low) : `${format(low)}–${high.toLocaleString("en-US")}`;
+const budgetRange = (field) => [0, 1].map((i) => budgetDays.reduce((sum, day) => sum + day[field][i], 0));
 
 const nightList = [
   {
@@ -1565,10 +1506,16 @@ function renderTabs() {
 
 function renderTimeline() {
   const day = getActiveDay();
+  const dailyBudget = budgetDays[itinerary.indexOf(day)];
   const filtered = day.stops.filter((stop) => state.activeFilter === "all" || stop.category === state.activeFilter);
   elements.daySummary.innerHTML = `
     <div><h3>${day.title}</h3><p>${day.summary}</p></div>
-    <div class="day-stats">${day.stats.map((s) => `<span class="stat-pill">${s}</span>`).join("")}</div>`;
+    <div class="day-stats">
+      ${day.stats.map((s) => `<span class="stat-pill">${s}</span>`).join("")}
+      <span class="stat-pill">車資 ${dailyBudget.transit ? yen(dailyBudget.transit) : "含周遊卡"}／兩人</span>
+      <span class="stat-pill">門票 ${priceRange(dailyBudget.entry)}／兩人</span>
+      <span class="stat-pill">餐費估 ${priceRange(dailyBudget.food)}／兩人</span>
+    </div>`;
   if (!filtered.length) {
     elements.timeline.innerHTML = `<p class="empty-state">這一天沒有符合此分類的行程點。</p>`;
     return;
@@ -1708,12 +1655,49 @@ function renderLodgingGrid() {
 }
 
 function renderBudgetGrid() {
-  renderCardGrid(elements.budgetGrid, budgetItems, (item) => `
-    <article class="info-card ${item.title.includes("合計") ? "dark" : ""}">
-      <h3>${item.title}</h3>
-      <div class="money-line"><strong>${item.cny}</strong><small>${item.twd}</small></div>
-      <p>${item.note}</p>
-    </article>`);
+  const transit = budgetDays.reduce((sum, day) => sum + day.transit, 0);
+  const entries = budgetRange("entry");
+  const meals = budgetRange("food");
+  const toTwd = (amount) => Math.round(amount * tripCosts.yenToTwd);
+  const withoutMeals = entries.map((entry) => transit + entry + tripCosts.lodging);
+  const excludingMeals = withoutMeals.map((amount) => toTwd(amount) + tripCosts.airfare);
+  const total = withoutMeals.map((amount, i) => toTwd(amount + meals[i]) + tripCosts.airfare);
+
+  const card = (title, cost, detail, featured = false) => `
+    <article class="info-card${featured ? " dark" : ""}">
+      <h3>${title}</h3>
+      <div class="money-line"><strong>${cost}</strong></div>
+      <p>${detail}</p>
+    </article>`;
+
+  elements.budgetGrid.innerHTML = `
+    <h3 class="budget-heading">交通、門票、機票與住宿</h3>
+    <div class="budget-grid">
+      ${card("車票", yen(transit), "按主選路線。1/3 地鐵已含在大阪周遊卡。")}
+      ${card("門票與大阪周遊卡", priceRange(entries), "含 1/3 周遊卡 ¥7,000。USJ 入園票保留購票前的估價區間。")}
+      ${card("機票與託運", twd(tripCosts.airfare), "11/30 查價估算。去程 GK050 約 NT$10,506、回程 IT213 約 NT$12,724，兩段各一件 20 kg。兩人含稅票價共 NT$21,245，捷星行李暫列 NT$940，虎航官網預購為 ¥5,000。")}
+      ${card("APA 五晚雙床房", yen(tripCosts.lodging), "11/30 官網查價，依住宿訂單與住宿稅為準。")}
+      ${card("不含餐費小計", priceRange(excludingMeals, twd), `含上述四項。日本當地部分為 ${priceRange(withoutMeals)}，再加機票與託運。`)}
+    </div>
+    <h3 class="budget-heading">餐費與全程合計</h3>
+    <div class="budget-grid">
+      ${card("餐費估算", priceRange(meals), `六天兩人約 ${priceRange(meals.map(toTwd), twd)}，可依實際用餐調整。`)}
+      ${card("含餐費全程合計", priceRange(total, twd), "換算以 1 JPY＝0.2089 TWD（臺灣銀行 11/27 日圓即期賣出）。刷卡匯差、可能另收的住宿稅、夜船、快速通關與購物另計。", true)}
+    </div>
+    <h3 class="budget-heading">每日明細（日圓，兩人）</h3>
+    <div class="budget-grid budget-day-grid">
+      ${budgetDays.map((day) => `
+        <article class="info-card">
+          <h4>${day.date}｜${day.place}</h4>
+          <dl class="budget-day-lines">
+            <div><dt>車票</dt><dd>${day.transit ? yen(day.transit) : "含周遊卡"}</dd></div>
+            <div><dt>門票</dt><dd>${priceRange(day.entry)}</dd></div>
+            <div><dt>餐費估算</dt><dd>${priceRange(day.food)}</dd></div>
+          </dl>
+          <p>${day.detail}</p>
+        </article>`).join("")}
+    </div>
+    <p class="budget-options">改搭車的差額（兩人） 12/31 改 Rapi:t 數位票加 ¥880、買一般票加 ¥1,400。1/5 改一般 Rapi:t 加 ¥520、改空港急行省 ¥880。道頓堀夜船自費加 ¥4,000。</p>`;
 }
 
 function renderFoodGrid() {

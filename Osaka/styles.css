@@ -1781,3 +1781,41 @@ textarea {
   width: 100%;
   margin-top: .5rem;
 }
+
+.budget-heading {
+  margin: 20px 0 12px;
+}
+
+.budget-heading:first-child {
+  margin-top: 0;
+}
+
+.budget-day-grid h4 {
+  margin: 0;
+}
+
+.budget-day-lines {
+  margin: 12px 0;
+}
+
+.budget-day-lines div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+}
+
+.budget-day-lines dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+
+.budget-day-lines div:last-child {
+  border-top: 1px solid var(--line, #ddd);
+}
+
+.budget-options {
+  margin: 15px 0 0;
+  color: var(--muted);
+}
