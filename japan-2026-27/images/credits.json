@@ -1,0 +1,56 @@
+{
+  "dotonbori": {
+    "title": "File:Dotonbori, Osaka, at night, November 2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 331631,
+    "artist": "Martin Falbisoner",
+    "source": "https://commons.wikimedia.org/wiki/File:Dotonbori%2C_Osaka%2C_at_night%2C_November_2016.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  },
+  "fushimi": {
+    "title": "File:Fushimi Inari-taisha senbon-torii, August 2019.jpg",
+    "license": "CC BY-SA 3.0",
+    "bytes": 396405,
+    "artist": "Jason Zhang",
+    "source": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_senbon-torii%2C_August_2019.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  },
+  "harukas": {
+    "title": "File:Illuminated Tennōji Park and Abeno Harukas, November 2015, Osaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 313291,
+    "artist": "Laitche",
+    "source": "https://commons.wikimedia.org/wiki/File:Illuminated_Tenn%C5%8Dji_Park_and_Abeno_Harukas%2C_November_2015%2C_Osaka.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  },
+  "osaka_castle": {
+    "title": "File:Osaka Castle Outer Moat and Osaka Business Park, November 2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 169148,
+    "artist": "Martin Falbisoner",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park%2C_November_2016.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  },
+  "tsutenkaku": {
+    "title": "File:Shinsekai and Tsutenkaku Tower.jpg",
+    "license": "CC0",
+    "bytes": 312384,
+    "artist": "Sakai Yayoi",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_Tower.jpg",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  },
+  "umeda": {
+    "title": "File:Umeda Sky Building, Osaka, November 2016 -02.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 128074,
+    "artist": "Martin Falbisoner",
+    "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building%2C_Osaka%2C_November_2016_-02.jpg",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "網站使用縮圖並在卡片內裁切顯示。"
+  }
+}

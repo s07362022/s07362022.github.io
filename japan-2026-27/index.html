@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="2026-27 跨年關西：難波 APA 基地、京都／奈良／USJ、GK050／IT213。" />
+    <meta name="theme-color" content="#243b34" />
+    <title>2026-27 關西跨年：難波基地・京都・奈良・USJ</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23243b34'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' fill='%23f7f3eb' font-family='Georgia'%3E阪%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="side-panel" aria-label="旅程總覽">
+        <a class="brand" href="#overview" aria-label="回到總覽">
+          <span class="brand-mark">阪</span>
+          <span><strong>難波基地・關西 6 日</strong><small>12/31–1/5・2 人</small></span>
+        </a>
+
+        <nav class="nav-links" aria-label="頁面導覽">
+          <a href="#overview">總覽</a>
+          <a href="#prep-briefing">行前說明</a>
+          <a href="#itinerary">每日行程</a>
+          <a href="#tickets">票券與預約</a>
+          <a href="#routes">交通速查</a>
+          <a href="#lodging">住宿</a>
+          <a href="#budget">價格預估</a>
+          <a href="#food">餐廳</a>
+          <a href="#night">夜間／備案</a>
+          <a href="#sources">參考來源</a>
+        </nav>
+
+        <section class="mini-card">
+          <p class="label">去程</p>
+          <strong>Jetstar GK050</strong>
+          <span>12/31 TPE 02:30 → KIX 06:00（T1）</span>
+        </section>
+        <section class="mini-card">
+          <p class="label">回程</p>
+          <strong>Tigerair IT213</strong>
+          <span>1/5 KIX 18:55 → TPE 21:15；託運 14:55 前</span>
+        </section>
+        <section class="mini-card">
+          <p class="label">住宿</p>
+          <strong>APA 難波駅前タワー</strong>
+          <span>12/31–1/5・兩人一間雙床・¥107,200</span>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <section class="hero-grid" id="overview">
+          <div class="hero-copy">
+            <p class="eyebrow">關西跨年・難波基地</p>
+            <h1>住難波 APA，跨年看大阪，白天跑京都和奈良。</h1>
+            <p>
+              捷星凌晨到關西，虎航晚上回桃園。暫按 12/31 至 1/5 全程住難波 APA，兩位成人共一間雙床房。京都與奈良各自當天來回。
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#itinerary">每日行程</a>
+              <a class="button ghost" href="#lodging">住宿與房價</a>
+              <a class="button ghost" href="#prep-briefing">下載 .ics</a>
+            </div>
+          </div>
+
+          <div class="status-board" aria-label="旅行關鍵資訊">
+            <article>
+              <span class="kicker">去程</span>
+              <strong>12/31 02:30 → 06:00</strong>
+              <small>GK050 TPE T1 → KIX T1・約 2h30</small>
+            </article>
+            <article>
+              <span class="kicker">回程</span>
+              <strong>1/5 18:55 → 21:15</strong>
+              <small>IT213・託運須 14:55 前購買</small>
+            </article>
+            <article>
+              <span class="kicker">基地</span>
+              <strong>APA 難波駅前タワー</strong>
+              <small>湊町1-2-13・JR難波徒歩1分・15:00/10:00</small>
+            </article>
+            <article>
+              <span class="kicker">日程</span>
+              <strong>京1／奈2／Pass3／USJ4</strong>
+              <small>12/31 黑門・古著・梅田藍天大樓</small>
+            </article>
+          </div>
+        </section>
+
+        <section class="prep-briefing-section" id="prep-briefing">
+          <div class="section-heading">
+            <div><h2>出發前先買票</h2></div>
+            <a class="button primary" href="#tickets">查看購票入口</a>
+          </div>
+          <div class="prep-card">
+            <div class="checklist" id="checklist"></div>
+          </div>
+          <div class="fold-toolbar">
+            <button class="button" type="button" id="downloadCalendar">下載行事曆</button>
+            <button class="button" type="button" id="expandAllFolds">全部展開</button>
+            <button class="button" type="button" id="collapseAllFolds">全部收合</button>
+          </div>
+          <details class="trip-notes">
+            <summary>自己的備註</summary>
+            <textarea id="tripNotes" rows="4" aria-label="自己的備註" placeholder="訂位代號或留給自己的提醒"></textarea>
+          </details>
+        </section>
+
+        <details class="fold-section">
+          <summary class="fold-summary"><span class="eyebrow">照片</span><strong>行程主題照片</strong></summary>
+          <section class="photo-strip" aria-label="行程主題照片">
+            <figure><img src="images/dotonbori.jpg" alt="道頓堀" loading="lazy" onerror="this.parentElement.remove()" /><figcaption>道頓堀</figcaption></figure>
+            <figure><img src="images/fushimi.jpg" alt="伏見稻荷" loading="lazy" onerror="this.parentElement.remove()" /><figcaption>伏見稻荷</figcaption></figure>
+            <figure><img src="images/osaka_castle.jpg" alt="大阪城" loading="lazy" onerror="this.parentElement.remove()" /><figcaption>大阪城</figcaption></figure>
+            <figure><img src="images/harukas.jpg" alt="Harukas" loading="lazy" onerror="this.parentElement.remove()" /><figcaption>Harukas 300</figcaption></figure>
+          </section>
+        </details>
+
+        <section class="trip-visual-section planner-layout" id="itinerary">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">每日行程</p>
+              <h2>每日行程</h2>
+            </div>
+            <div class="filter-row" aria-label="行程分類篩選">
+              <button class="filter-chip active" type="button" data-filter="all">全部</button>
+              <button class="filter-chip" type="button" data-filter="transport">交通</button>
+              <button class="filter-chip" type="button" data-filter="heritage">古蹟</button>
+              <button class="filter-chip" type="button" data-filter="food">餐廳</button>
+              <button class="filter-chip" type="button" data-filter="night">夜景</button>
+              <button class="filter-chip" type="button" data-filter="shopping">逛街</button>
+            </div>
+          </div>
+
+          <div class="day-tabs" id="dayTabs" role="tablist" aria-label="選擇日期"></div>
+
+          <div class="planner-grid">
+            <section class="timeline-panel" aria-live="polite">
+              <div class="day-summary" id="daySummary"></div>
+              <div class="timeline" id="timeline"></div>
+            </section>
+
+            <aside class="inspector" aria-label="行程細節">
+              <p class="eyebrow">行程細節</p>
+              <h3 id="detailTitle">選一個行程點</h3>
+              <p id="detailMeta"></p>
+              <dl class="detail-list">
+                <div><dt>交通</dt><dd id="detailTransit">-</dd></div>
+                <div><dt>預約</dt><dd id="detailBooking">-</dd></div>
+                <div><dt>備註</dt><dd id="detailNote">-</dd></div>
+              </dl>
+              <div class="detail-actions" id="detailActions"></div>
+            </aside>
+          </div>
+        </section>
+
+        <details class="fold-section" id="tickets">
+          <summary class="fold-summary">
+            <span class="eyebrow">票券</span>
+            <strong>票券與預約總表</strong>
+            <span class="soft-badge">購票入口・刷卡方式</span>
+          </summary>
+          <div class="fold-body route-section"><div class="route-grid" id="ticketGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="routes">
+          <summary class="fold-summary">
+            <span class="eyebrow">交通速查</span>
+            <strong>機場、Suica 與跨城交通</strong>
+            <span class="soft-badge">台日交通・車資・轉乘</span>
+          </summary>
+          <div class="fold-body route-section"><div class="route-grid" id="routeGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="lodging" open>
+          <summary class="fold-summary">
+            <span class="eyebrow">住宿</span>
+            <strong>APA 難波・五晚雙床房</strong>
+            <span class="soft-badge">官網查價 ¥107,200</span>
+          </summary>
+          <div class="fold-body route-section"><div class="route-grid" id="lodgingGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="budget">
+          <summary class="fold-summary">
+            <span class="eyebrow">預算</span>
+            <strong>價格預估</strong>
+            <span class="soft-badge">兩人合計・日圓／台幣</span>
+          </summary>
+          <div class="fold-body budget-section"><div class="budget-grid" id="budgetGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="food">
+          <summary class="fold-summary">
+            <span class="eyebrow">餐廳</span>
+            <strong>餐廳安排</strong>
+            <span class="soft-badge">含 Excel 店家</span>
+          </summary>
+          <div class="fold-body food-section"><div class="food-grid" id="foodGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="night">
+          <summary class="fold-summary">
+            <span class="eyebrow">夜間</span>
+            <strong>跨年與備案</strong>
+            <span class="soft-badge">御堂筋燈飾／道頓堀夜船</span>
+          </summary>
+          <div class="fold-body night-section"><div class="night-grid" id="nightGrid"></div></div>
+        </details>
+
+        <details class="fold-section" id="sources">
+          <summary class="fold-summary"><span class="eyebrow">參考來源</span><strong>資料來源</strong></summary>
+          <div class="fold-body source-section">
+            <p class="section-lead">含你的航班截圖、APA Booking、Excel《大阪行》、官方票價頁。</p>
+            <div class="source-grid" id="sourceGrid"></div><p><a href="images/credits.json">照片作者與授權</a></p>
+          </div>
+        </details>
+
+        <footer class="page-footer">
+          <span>資料更新：2026-11-30。APA 房價為當日查價，航班與年節營業依實際確認頁。</span>
+        </footer>
+      </main>
+    </div>
+
+    <nav class="mobile-quick-nav" aria-label="手機快速導覽">
+      <a href="#prep-briefing">行前</a>
+      <a href="#itinerary">行程</a>
+      <a href="#lodging">住宿</a>
+      <a href="#tickets">票券</a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
