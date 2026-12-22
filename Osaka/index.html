@@ -421,7 +421,7 @@ img {
 
 .day-summary {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
   gap: 16px;
   padding: 18px;
   border-bottom: 1px solid var(--line);
@@ -1867,6 +1867,7 @@ textarea {
           <a href="#overview">總覽</a>
           <a href="#prep-briefing">行前說明</a>
           <a href="#harden">Harden認為必去</a>
+          <a href="#mine">我的必去</a>
           <a href="#itinerary">每日行程</a>
           <a href="#tickets">票券與預約</a>
           <a href="#routes">交通速查</a>
@@ -1898,9 +1899,9 @@ textarea {
         <section class="hero-grid" id="overview">
           <div class="hero-copy">
             <p class="eyebrow">Osaka・關西跨年</p>
-            <h1>環球跨年，走過神戶港與京都。</h1>
+            <h1>環球跨年，走過京都、神戶與大阪夜景。</h1>
             <p>
-              12/31 和元旦留給環球，1/2 去神戶，1/3 逛大阪城與兩個展望台，1/4 一天走完京都三個必去點。
+              12/31 白天走中之島、堀江、美國村、道頓堀，晚上環球跨年；1/1 環球全天；1/2 京都東線（伏見稻荷、和服、清水寺、祇園、哲學之道、銀閣寺）接梅田夜景；1/3 京都西線（金閣寺、嵐山）接 HARUKAS；1/4 神戶布引香草園與港邊；1/5 大阪城後回台。
             </p>
             <div class="hero-actions">
               <a class="button primary" href="#itinerary">每日行程</a>
@@ -1934,7 +1935,7 @@ textarea {
         </section>
 
 <figure class="preview-cover"><img data-photo="images/dotonbori.jpg" alt="大阪市區道頓堀夜景" fetchpriority="high" /><figcaption>大阪・道頓堀夜景</figcaption></figure>
-<section class="print-only"><h1>Osaka｜關西跨年旅行手帳</h1><p>12/31 樂桃 MM030 桃園 T1 02:00 → 關西 T2 05:30；1/5 虎航 IT213 關西 T1 18:55 → 桃園 T1 21:20。</p><p>Hearton Hotel Shinsaibashi Nagahoridori。〒550-0013 大阪市西區新町 1-5-11。 15:00 入住／11:00 退房。</p><section class="print-day"><h2>12/31（四） 環球跨年</h2><p>樂桃清晨抵關西 T2。先寄行李，逛黑門市場和心齋橋 GU／UNIQLO，晚間進環球看煙火。</p><ol><li><strong>02:00–05:30 樂桃 MM030｜桃園 T1 → 關西 T2</strong><p>TPE T1 → KIX T2｜飛行約 2 小時 30 分｜機票與託運待填</p><p>12/30 23:30 建議抵桃園 T1；起降均為當地時間。</p></li><li><strong>約 06:30–08:30 關西 T2 → 四ツ橋 → 飯店寄行李</strong><p>T2 → 免費接駁至 Aeroplaza → 南海關西空港 → 南海難波 → Metro 四ツ橋｜接駁車程 7–9 分；南海急行約 45 分；另留入境、候車與轉乘｜接駁免費；急行 ¥970＋地鐵約 ¥190／人</p><p>出關後搭免費接駁到 Aeroplaza，上 2F 往關西空港站。到難波跟四つ橋線標誌轉乘一站，四ツ橋 2 號出口步行 1 分。</p></li><li><strong>09:00 黑門市場早餐</strong><p>飯店 → 黑門市場 → 心齋橋筋｜步行約 20–25 分；市場到心齋橋筋約 15–20 分｜早餐約 ¥2,000–4,000／兩人</p><p>先吃海鮮、熟食或簡單早餐。各攤年末時間以店家公告為準。</p></li><li><strong>11:00 心齋橋 GU／UNIQLO</strong><p>黑門 → 心齋橋筋 2-1-17 → 可選旗艦店 1-2-17｜店到店步行；旗艦店另約 5–8 分｜購物另計</p><p>GU 心齋橋店與 UNIQLO 心齋橋筋商店街店同地址。時間以 11:00 暫抓，出發前複核 12/31 特別營業。</p></li><li><strong>12:15 心齋橋 PARCO 午餐</strong><p>GU／UNIQLO → 心齋橋 PARCO B2F｜步行約 5–10 分｜午餐約 ¥1,500–2,500／兩人</p><p>霓虹食堂街吃大阪燒、烏龍麵或定食。</p></li><li><strong>15:00 哈頓飯店入住</strong><p>心齋橋站 → 飯店｜步行約 5 分；若從梅田回程約 30–45 分｜五晚房價待填</p><p>辦好入住後休息、充電，17:00 左右出門。</p></li><li><strong>17:00 環球影城｜進園前晚餐</strong><p>飯店 → 阪神大阪難波 → 西九条 → JR 夢咲線 Universal City → CityWalk｜含步行、轉乘約 40–55 分｜阪神＋JR 約 ¥400／人</p><p>先在 CityWalk 吃簡餐，19:00 持跨年票入場。</p></li><li><strong>19:00 NO LIMIT! COUNTDOWN 2027</strong><p>USJ 入口 → Lagoon｜煙火 23:50–00:05｜門票＋快速通關 NT$9,410／兩人</p><p>17:00–19:00 清場；19:00 開始跨年場。約 23:00 前後往 Lagoon 移動，依現場引導。</p></li><li><strong>00:20 後 跨年散場回心齋橋</strong><p>Universal City → 西九条 → JR 大阪環狀線市區站 → 計程車回飯店｜JR 臨時車約至 03:00；末段估時視車次及叫車｜夜間交通另計</p><p>約 12/21 查 WESTER 詳細班表，按轉乘選市區下車站，或視現場直接搭計程車。</p></li></ol></section><section class="print-day"><h2>1/1（五） 環球影城全日</h2><p>回飯店休息後，早上憑有效的同一張 Party Pass 再入園。晚上 21:00 閉園。</p><ol><li><strong>09:00 哈頓飯店 → 環球影城</strong><p>飯店 → 阪神大阪難波 → 西九条 → JR 夢咲線 Universal City → CityWalk｜含轉乘與步行約 40–55 分｜鐵路來回約 ¥1,600／兩人</p><p>原票須為有效跨年 Party Pass，帶同一張 QR。</p></li><li><strong>09:45 任天堂區與哈利波特區</strong><p>USJ 入口 → 園內各區｜按快速通關時間及候位｜套票費已列 12/31</p><p>先看快速通關指定時段。跨年活動期間任天堂區整理券／抽選券每人只發一次，僅由官方 App 發券。</p></li><li><strong>12:30 園區午餐或 CityWalk</strong><p>園內餐廳／CityWalk｜預留 45–75 分含排隊｜全日餐費估 ¥6,500–10,000／兩人</p><p>可在園內用餐；持有效跨年 Party Pass 可出園到 CityWalk 再入園。</p></li><li><strong>14:00–20:30 遊樂設施、商店和晚餐</strong><p>依購票指定時段安排｜21:00 閉園｜晚餐列餐費</p><p>下午補熱門設施及商店，晚餐依人潮調整。</p></li><li><strong>20:30 後 搭車回心齋橋</strong><p>Universal City → 西九条 → 阪神大阪難波 → 飯店｜約 40–55 分｜已列當日車資</p><p>從 JR 西九条出閘再刷入阪神，難波下車後步行回飯店。</p></li></ol></section><section class="print-day"><h2>1/2（六） 神戶一日遊</h2><p>北野看異人館街，走回三宮吃神戶牛或到南京町吃小食，下午沿港邊走到 Harborland 看夜景。</p><ol><li><strong>09:00 心齋橋 → 阪神神戶三宮</strong><p>飯店 → 阪神大阪難波 → 神戶三宮 HS32｜步行約 15–20 分；快速急行約 40–50 分｜阪神約 ¥420／人單程</p><p>到阪神大阪難波找往「神戸三宮」的快速急行，直達班次優先。</p></li><li><strong>10:15 北野異人館街</strong><p>阪神神戶三宮 → 北野坂 → 北野町廣場｜上坡步行約 18–25 分｜街區免費；個別館舍另購</p><p>逛北野坂、北野町廣場，風見雞館優先看外觀；各館新年營業依公告。</p></li><li><strong>11:45 三宮神戶牛午餐／南京町小食</strong><p>北野 → 三宮 → 元町南京町｜下坡回三宮 15–20 分；三宮到南京町約 12–18 分｜全日餐費估 ¥6,500–10,500／兩人；高價神戶牛套餐另估</p><p>想吃鐵板神戶牛先確認餐廳與套餐，或到南京町吃豬肉包、點心。</p></li><li><strong>13:15 南京町、舊居留地</strong><p>南京町廣場 → 元町商店街 → 舊居留地｜步行約 8–15 分｜街區免費，購物另計</p><p>從南京町往海側走，沿路看石造商館與街景。</p></li><li><strong>14:30 美利堅公園・BE KOBE</strong><p>舊居留地 → 美利堅公園 → 神戶港塔｜步行約 10–15 分｜公園免費；港塔可選 ¥1,000／人</p><p>拍港景與 BE KOBE；若上港塔，展望樓層 ¥1,000、含頂樓 ¥1,200／人，指定時段。</p></li><li><strong>16:20 Harborland／MOSAIC 港景晚餐</strong><p>美利堅公園 → 海港步道 → Harborland umie MOSAIC｜步行約 15–20 分｜商場及戶外免費；餐費另計</p><p>傍晚從 MOSAIC 反望港塔，吃完晚餐再回大阪。</p></li><li><strong>18:45 元町 → 阪神大阪難波</strong><p>Harborland → 阪神元町 → 神戶三宮 → 大阪難波 → 飯店｜到元町步行約 15–25 分；鐵路約 45–55 分｜按阪神站間車資，兩人往返先抓 ¥1,680</p><p>元町搭往大阪方向列車，必要時在神戶三宮轉難波方向快速急行；難波再步行回飯店。</p></li></ol></section><section class="print-day"><h2>1/3（日） 大阪周遊卡</h2><p>09:30 心齋橋出發。大阪城 → 梅田藍天大樓 → HARUKAS 300 → 新世界，晚餐吃八重勝。</p><ol><li><strong>09:30 大阪城天守與豐臣石垣館</strong><p>飯店 → 心齋橋 M19 → 本町 M18／C16 → 谷町四丁目 C18 → 大手門 → 天守閣｜含地鐵和步行約 35–50 分，到城後留約 80–95 分｜周遊卡兩人 ¥7,000；天守＋石垣館單買 ¥1,200／人</p><p>哈頓飯店走到心齋橋站約 5 分，搭御堂筋線到本町轉中央線。</p></li><li><strong>11:55 大阪城 → 梅田｜牛筋蔥燒午餐</strong><p>大阪城 → 谷町四丁目 T23 → 東梅田 T20 → 梅田午餐｜電車約 7 分；含步行約 30–40 分｜車資含周遊卡；全日餐飲抓 ¥6,500–9,000／兩人</p><p>大阪城看完搭谷町線到東梅田，午餐吃やまもと牛筋蔥燒；候位太長就吃附近簡餐。</p></li><li><strong>13:10 梅田藍天大樓・空中庭園展望台</strong><p>東梅田午餐 → JR 大阪站北側 → 梅田藍天大樓｜東梅田步行約 15–20 分；展望台留約 45–60 分｜大阪周遊卡 15:00 前入場；一般 ¥2,000／人</p><p>吃完午餐直接去空中庭園，目標 13:10 到，15:00 前憑周遊卡驗票。</p></li><li><strong>14:25 梅田加碼｜HEP FIVE 或梅北公園</strong><p>藍天大樓 → 梅北公園／HEP FIVE → 梅田 M16｜園區步行約 10–20 分；摩天輪另留候位與搭乘約 15 分｜周遊卡涵蓋；單買 ¥1,000／人</p><p>空中庭園順利走完才加碼。HEP FIVE 與梅北公園二選一；14:55 前往梅田站。</p></li><li><strong>15:20 梅田 → 天王寺・HARUKAS 300</strong><p>梅田 → 天王寺 → HARUKAS 300｜車程約 15 分；含步行 25–40 分｜網路前售 ¥1,980／人，兩人 ¥3,960</p><p>御堂筋線搭到天王寺，預計約 16:00 到展望台入口，留 60–90 分鐘看傍晚景色。</p></li><li><strong>17:30 新世界・通天閣一般展望台</strong><p>天王寺 → 新世界 → 通天閣｜步行約 15–20 分；街區與展望台留約 60–90 分｜一般展望台周遊卡涵蓋；1/3 現金票 ¥1,800／人</p><p>從 HARUKAS 步行到新世界、拍通天閣招牌街。用周遊卡到現場換一般展望台時段票。等候時逛ジャンジャン橫丁，時段太晚可保留外觀拍照。</p></li><li><strong>18:30 八重勝串炸 → 心齋橋</strong><p>通天閣 → 八重勝 → 動物園前 → 心齋橋｜通天閣步行約 5–8 分；餐後回難波含步行約 20–30 分｜餐費估 ¥4,000–6,000／兩人；回程地鐵含周遊卡</p><p>在ジャンジャン橫丁現場候位，點牛串、どて焼與當日炸物。候位超過約 40 分、或遇年節休店，就改同一條巷子的串炸達摩。</p></li></ol></section><section class="print-day"><h2>1/4（一） 京都一日遊</h2><p>沿之前順序走伏見稻荷本殿、祇園、清水寺，再跨到嵐山。下午保留竹林與渡月橋，天龍寺視抵達時間。</p><ol><li><strong>08:00 心齋橋 → 京阪伏見稻荷</strong><p>心齋橋 M19 → 淀屋橋 M17 → 京阪丹波橋 → 伏見稻荷｜飯店到大社約 75–95 分｜大阪地鐵約 ¥190＋京阪 ¥490／人</p><p>搭御堂筋線到淀屋橋，換京阪特急，丹波橋再換停伏見稻荷的普通或準急。</p></li><li><strong>09:25 伏見稻荷本殿</strong><p>京阪伏見稻荷站 → 參道 → 大社本殿 → 回站｜步行每段約 5–10 分，排隊另計｜免費</p><p>參拜本殿後折返，留時間給清水寺與嵐山。</p></li><li><strong>10:50 祇園花見小路・八坂神社</strong><p>伏見稻荷 → 祇園四條 → 花見小路 → 八坂神社｜京阪約 9–10 分，步行逛街約 20–35 分｜京阪普通票另計</p><p>保留花見小路與八坂神社，午餐以蕎麥麵、定食或外帶為主，避免長時間候位。</p></li><li><strong>12:00 清水寺・二年坂三年坂</strong><p>八坂神社 → 寧寧之道 → 二年坂 → 三年坂 → 清水寺｜由八坂神社步行約 25–35 分，寺內跟人潮調整｜¥500／成人</p><p>現場買清水寺票。13:15 目標離開寺院，最晚 13:45 往京都站。</p></li><li><strong>13:15 清水寺 → 京都站 → JR 嵯峨嵐山</strong><p>下坡至五条坂 → 市巴士 206 京都駅行 → JR 嵯峨野線 → 嵯峨嵐山｜巴士、JR、候車及步行合計約 60–85 分｜206 約 ¥230＋JR 約 ¥240／人</p><p>五条坂看「京都駅行」方向。京都站跟嵯峨野線標誌，搭往嵯峨嵐山的普通或快速。若巴士排隊太長，改搭計程車到京都站，另計費用。</p></li><li><strong>14:50 嵐山・天龍寺庭園與竹林</strong><p>JR 嵯峨嵐山站 → 天龍寺 → 北門 → 竹林小徑｜至天龍寺步行約 13 分；園內和竹林預留 45–70 分｜天龍寺庭園 ¥500／人；竹林免費</p><p>如果晚於 16:10 才抵嵐山，直接走竹林和渡月橋，天龍寺留下次。</p></li><li><strong>16:25 渡月橋・桂川河畔</strong><p>竹林 → 長辻通 → 渡月橋 → 阪急嵐山｜竹林到橋約 12–18 分，再走約 8–12 分到阪急站｜免費</p><p>走到橋南側往阪急站回大阪，和菓子或咖啡視時間。</p></li><li><strong>17:15 阪急嵐山 → 心齋橋</strong><p>阪急嵐山 → 桂 → 大阪梅田 → 御堂筋線心齋橋｜含步行、候車與換乘約 75–90 分｜阪急 ¥410＋大阪地鐵約 ¥240／人</p><p>在桂轉阪急京都線往大阪梅田，出站換御堂筋線，晚餐回心齋橋。</p></li></ol></section><section class="print-day"><h2>1/5（二） 難波半日與回台</h2><p>從哈頓退房寄行李，逛難波八阪、電電城和道具屋筋；午餐後取行李，搭南海至關西 T1。</p><ol><li><strong>09:30 哈頓飯店退房、寄行李</strong><p>飯店櫃檯｜最晚 11:00 退房｜住宿依訂單</p><p>退房當日可寄放，下午取件。</p></li><li><strong>10:00 難波八阪神社｜獅子殿</strong><p>哈頓飯店 → 難波八阪神社｜步行約 25–30 分｜免費</p><p>先逛市區的獅子舞台，保留約 20–30 分拍照。</p></li><li><strong>10:45 日本橋電電城</strong><p>八阪神社 → 日本橋電電城｜步行約 12–18 分；停留 35–50 分｜街區免費，購物另計</p><p>逛模型、遊戲與中古公仔店，挑有興趣的店進去，部分商家約 11:00 才開。</p></li><li><strong>11:45 千日前道具屋筋</strong><p>電電城 → 千日前道具屋筋｜步行約 5–10 分；逛約 25–35 分｜街區免費，購物另計</p><p>看日本食器、廚具和食品模型。</p></li><li><strong>12:15 楽洛亭燒肉 → 回飯店取行李</strong><p>道具屋筋 → 楽洛亭本店 → 哈頓飯店｜午餐後回飯店步行約 18–25 分｜A 套餐參考 ¥1,430／人</p><p>吃完步行回心齋橋，13:45 前取行李。</p></li><li><strong>14:00 四ツ橋 → 南海難波 → 關西 T1</strong><p>四ツ橋 Y14 → なんば Y15 → 南海難波 3F → 關西空港站 → T1 4F｜飯店至南海月台預留 20–30 分；Rapi:t 約 36–37 分｜Rapi:t 數位 ¥1,410＋地鐵約 ¥190／人</p><p>取行李後從四ツ橋站搭一站到難波，跟 NANKAI 標誌到 3F 北改札。15:05 目標班次，15:35 備案。</p></li><li><strong>16:25 Tigerair IT213 報到</strong><p>KIX T1 4F｜約 1.5 小時｜託運另計</p><p>櫃檯 16:25–18:10；閘門起飛前 10 分關。託運須 14:55 前已購買。</p></li><li><strong>18:55 IT213 起飛 → TPE 21:20</strong><p>KIX → TPE T1｜約 3h25m｜依訂單</p><p>台灣虎航；1/5 指定班次查價顯示飛行約 3 小時 25 分。</p></li></ol></section></section>
+<section class="print-only"><h1>Osaka｜關西跨年旅行手帳</h1><p>12/31 樂桃 MM030 桃園 T1 02:00 → 關西 T2 05:30；1/5 虎航 IT213 關西 T1 18:55 → 桃園 T1 21:20。</p><p>Hearton Hotel Shinsaibashi Nagahoridori。〒550-0013 大阪市西區新町 1-5-11。 15:00 入住／11:00 退房。</p><section class="print-day"><h2>12/31（四） 環球跨年</h2><p>樂桃清晨抵關西 T2。先寄行李，白天走中之島、堀江、美國村、道頓堀，晚間進環球看煙火。</p><ol><li><strong>02:00–05:30 樂桃 MM030｜桃園 T1 → 關西 T2</strong><p>TPE T1 → KIX T2｜飛行約 2 小時 30 分｜機票與託運待填</p><p>12/30 23:30 建議抵桃園 T1；起降均為當地時間。</p></li><li><strong>約 06:30–08:30 關西 T2 → 四ツ橋 → 飯店寄行李</strong><p>T2 → 免費接駁至 Aeroplaza → 南海關西空港 → 南海難波 → Metro 四ツ橋｜接駁車程 7–9 分；南海急行約 45 分；另留入境、候車與轉乘｜接駁免費；急行 ¥970＋地鐵約 ¥190／人</p><p>出關後搭免費接駁到 Aeroplaza，上 2F 往關西空港站。到難波跟四つ橋線標誌轉乘一站，四ツ橋 2 號出口步行 1 分。</p></li><li><strong>09:15 中之島（公園、中央公會堂、市役所）</strong><p>四ツ橋 → 四つ橋線 → 肥後橋 → 中之島公園｜地鐵約 5–8 分（推論）；散步約 60–75 分｜地鐵約 ¥190／人</p><p>你的優先景點。早上人少，河景與紅磚中央公會堂好拍。冬季玫瑰園多半沒花，主要走河岸與橋。</p></li><li><strong>11:00 堀江</strong><p>中之島 → 四つ橋線 → 四ツ橋站附近 → 堀江｜地鐵約 5–8 分；逛街約 60 分｜購物另計</p><p>你的優先景點。小店與咖啡店多數 11:00 前後才開，離哈頓飯店很近。</p></li><li><strong>12:15 美國村</strong><p>堀江 → 美國村（三角公園一帶）｜步行約 10–15 分；逛約 60 分｜購物另計</p><p>你的優先景點。三角公園、橘街一帶街拍與小店。</p></li><li><strong>13:30 道頓堀・午餐</strong><p>美國村 → 心齋橋筋 → 戎橋 → 道頓堀｜步行約 10–15 分；午餐加拍照約 90 分｜午餐約 ¥1,500–3,000／兩人</p><p>你的優先景點。固力果招牌、戎橋、章魚燒或大阪燒擇一，不必排名店。</p></li><li><strong>15:00 哈頓飯店入住</strong><p>道頓堀 → 心齋橋筋 → 哈頓飯店｜步行約 20–25 分｜五晚房價待填</p><p>辦好入住後休息、充電，17:00 左右出門。</p></li><li><strong>17:00 環球影城｜進園前晚餐</strong><p>飯店 → 阪神大阪難波 → 西九条 → JR 夢咲線 Universal City → CityWalk｜含步行、轉乘約 40–55 分｜阪神＋JR 約 ¥400／人</p><p>先在 CityWalk 吃簡餐，19:00 持跨年票入場。</p></li><li><strong>19:00 NO LIMIT! COUNTDOWN 2027</strong><p>USJ 入口 → Lagoon｜煙火 23:50–00:05｜門票＋快速通關 NT$9,410／兩人</p><p>17:00–19:00 清場；19:00 開始跨年場。約 23:00 前後往 Lagoon 移動，依現場引導。</p></li><li><strong>00:20 後 跨年散場回心齋橋</strong><p>Universal City → 西九条 → JR 大阪環狀線市區站 → 計程車回飯店｜JR 臨時車約至 03:00；末段估時視車次及叫車｜夜間交通另計</p><p>約 12/21 查 WESTER 詳細班表，按轉乘選市區下車站，或視現場直接搭計程車。</p></li></ol></section><section class="print-day"><h2>1/1（五） 環球影城全日</h2><p>回飯店休息後，早上憑有效的同一張 Party Pass 再入園。晚上 21:00 閉園。</p><ol><li><strong>09:00 哈頓飯店 → 環球影城</strong><p>飯店 → 阪神大阪難波 → 西九条 → JR 夢咲線 Universal City → CityWalk｜含轉乘與步行約 40–55 分｜鐵路來回約 ¥1,600／兩人</p><p>原票須為有效跨年 Party Pass，帶同一張 QR。</p></li><li><strong>09:45 任天堂區與哈利波特區</strong><p>USJ 入口 → 園內各區｜按快速通關時間及候位｜套票費已列 12/31</p><p>先看快速通關指定時段。跨年活動期間任天堂區整理券／抽選券每人只發一次，僅由官方 App 發券。</p></li><li><strong>12:30 園區午餐或 CityWalk</strong><p>園內餐廳／CityWalk｜預留 45–75 分含排隊｜全日餐費估 ¥6,500–10,000／兩人</p><p>可在園內用餐；持有效跨年 Party Pass 可出園到 CityWalk 再入園。</p></li><li><strong>14:00–20:30 遊樂設施、商店和晚餐</strong><p>依購票指定時段安排｜21:00 閉園｜晚餐列餐費</p><p>下午補熱門設施及商店，晚餐依人潮調整。</p></li><li><strong>20:30 後 搭車回心齋橋</strong><p>Universal City → 西九条 → 阪神大阪難波 → 飯店｜約 40–55 分｜已列當日車資</p><p>從 JR 西九条出閘再刷入阪神，難波下車後步行回飯店。</p></li></ol></section><section class="print-day"><h2>1/2（六） 京都東線和服日＋梅田夜景</h2><p>一早伏見稻荷，再到清水寺／祇園一帶租和服，走清水寺、二年坂三年坂、花見小路，最後走哲學之道到銀閣寺，17:45 前還和服，晚上搭阪急到梅田看藍天大樓夜景。</p><ol><li><strong>05:45 心齋橋 → 京阪伏見稻荷</strong><p>心齋橋 → 淀屋橋 → 京阪特急 → 丹波橋 → 伏見稻荷｜約 75–95 分（舊版估時）｜大阪地鐵約 ¥190＋京阪 ¥490／人</p><p>用大阪早班車，早到先拜伏見稻荷再租和服。</p></li><li><strong>07:15 伏見稻荷千本鳥居</strong><p>京阪伏見稻荷站 → 本殿 → 千本鳥居 → 回站｜約 90–120 分，視走到哪裡｜免費</p><p>Harden 必去。1/2 還在新年假期，初詣人潮可能很多，7:15 人相對少。走到四ツ辻就折返，保留力氣給和服行程。</p></li><li><strong>09:15 京阪 → 祇園四條／清水五条 → 和服店</strong><p>伏見稻荷 → 京阪 → 清水五条或祇園四條 → 和服店｜約 20–30 分｜京阪約 ¥210／人</p><p>到清水寺或祇園一帶的和服店。Kyokomachi 年節每天 9:00–18:00；Gion Kimono CASA 休到 1/4，不能選。</p></li><li><strong>09:45 和服體驗（雙人）</strong><p>和服店挑選與著裝｜著裝約 60–90 分（含髮型）｜雙人方案約 ¥7,600–13,000／兩人</p><p>雙人和服體驗。穿和服走路慢，下午只排東山一帶＋哲學之道，最晚 17:45 前還。</p></li><li><strong>11:00 清水寺・二年坂三年坂</strong><p>和服店 → 清水寺 → 二年坂 → 三年坂｜清水寺約 60–75 分；坂道 30 分｜清水寺 ¥500／人</p><p>Harden 必去。拍照人潮多，穿和服排隊會久，保留彈性。</p></li><li><strong>12:30 午餐（簡單）</strong><p>三年坂 → 祇園方向｜約 45–60 分｜約 ¥1,500–3,000／兩人</p><p>在祇園或八坂神社附近吃蕎麥麵、定食或外帶。年節京都不少小餐廳 1/4 前休。</p></li><li><strong>13:30 祇園・花見小路・八坂神社</strong><p>八坂神社 → 花見小路｜步行約 45–60 分｜免費</p><p>你的必去。穿和服逛花見小路。</p></li><li><strong>14:40 祇園 → 哲學之道南端</strong><p>祇園 → 市巴士或計程車 → 若王子橋／南禪寺方向｜約 20–30 分（推論）｜巴士 ¥230／人；計程車另計</p><p>穿和服走路慢，建議搭車到哲學之道南端。</p></li><li><strong>15:00 哲學之道</strong><p>若王子橋 → 哲學之道 → 銀閣寺道｜步行約 30–40 分｜免費</p><p>你的必去。從南往北走，終點是銀閣寺。冬季人少，樹林和疏水道很好拍。</p></li><li><strong>15:45 銀閣寺</strong><p>銀閣寺道 → 銀閣寺｜約 35–45 分；冬季 16:30 關門｜¥1,000／人</p><p>你的必去。1/1–1/4 開放；冬季 9:00–16:30，建議 15:45 前入場。</p></li><li><strong>16:45 銀閣寺 → 還和服</strong><p>銀閣寺道 → 巴士 → 清水寺／祇園｜約 30–40 分｜巴士 ¥230／人</p><p>17:45 前還到和服店；Kyokomachi 最晚 18:00。若趕不上，改搭計程車。</p></li><li><strong>18:00 祇園 → 阪急河原町 → 大阪梅田</strong><p>祇園四條 → 步行過鴨川 → 阪急河原町 → 阪急京都線特急 → 大阪梅田｜步行約 7–10 分；阪急特急約 45 分（推論）｜阪急約 ¥410／人</p><p>換回平常衣服後直接去梅田，不回飯店。</p></li><li><strong>19:15 梅田藍天大樓空中庭園夜景</strong><p>阪急梅田 → 梅田藍天大樓｜步行約 15–20 分；展望台留 45–60 分（22:00 停止入場）｜一般 ¥2,000／人</p><p>Harden 必去。官網平常營業 9:30–22:30。1/2 年始營業待確認，沒開就改在梅田吃晚餐後回飯店。</p></li><li><strong>21:00 HEP FIVE 摩天輪（選配）</strong><p>藍天大樓 → HEP FIVE｜步行約 15–20 分；摩天輪約 15 分｜摩天輪約 ¥1,000／人（舊資料，待確認）</p><p>摩天輪平常 11:00–22:45（最後上車）。LUCUA 購物 20:30 關，到梅田時已來不及，只留摩天輪。</p></li><li><strong>21:45 梅田 → 心齋橋回飯店</strong><p>梅田 → 御堂筋線 → 心齋橋 → 飯店｜地鐵約 5 分；含步行約 25 分｜約 ¥240／人</p><p>搭御堂筋線回心齋橋，走回哈頓飯店。</p></li></ol></section><section class="print-day"><h2>1/3（日） 京都西線＋HARUKAS 夜景</h2><p>一早到京都看金閣寺，再去嵐山（天龍寺、竹林、渡月橋），傍晚回大阪天王寺看 HARUKAS 300 日落夜景。</p><ol><li><strong>06:45 心齋橋 → 梅田 → 京都 → 金閣寺</strong><p>心齋橋 → 御堂筋線梅田 → JR 京都線新快速 → 京都站 → 市巴士 205 → 金閣寺道｜含轉乘約 2 小時（推論）｜地鐵＋JR 約 ¥820／人；巴士 ¥230／人</p><p>金閣寺 9:00 開門，目標 9:00 前到門口。京都站巴士站排隊時間要多抓。</p></li><li><strong>09:00 金閣寺</strong><p>金閣寺道 → 鹿苑寺 → 金閣｜參觀約 45–60 分｜¥500／人</p><p>1/1–1/4 照常開放，9:00–17:00（已查）。你的必去。</p></li><li><strong>10:15 金閣寺 → 嵐山</strong><p>金閣寺道 → 北野白梅町（巴士）→ 京福電鐵 → 嵐山；或回京都站轉 JR 嵯峨野線｜約 60–80 分（推論，請在出發前以乘換案內核對）｜約 ¥460／人（暫估）</p><p>兩個路線都可行，擇人潮少的搭。若巴士排太久，改計程車到京都站或嵐山。</p></li><li><strong>11:30 渡月橋・午餐</strong><p>嵐山站 → 渡月橋 → 桂川河畔｜步行約 10–15 分；午餐 45–60 分｜午餐約 ¥1,500–3,000／兩人</p><p>先走渡月橋拍照，再午餐或吃和菓子。</p></li><li><strong>12:30 天龍寺庭園・竹林小徑</strong><p>渡月橋 → 天龍寺 → 北門 → 竹林小徑｜庭園 45 分，竹林 20–30 分｜天龍寺庭園 ¥500／人；竹林免費</p><p>Harden 必去（嵐山）。天龍寺庭園 16:50 最後受理；13:45 前離開嵐山，趕傍晚的 HARUKAS。</p></li><li><strong>14:00 嵐山 → 天王寺</strong><p>JR 嵯峨嵐山 → 京都 → 大阪 → 大阪環狀線 → 天王寺｜約 90 分（推論）｜約 ¥1,000–1,200／人（暫估）</p><p>14:00 前離開，才趕得上傍晚日落。</p></li><li><strong>15:45 HARUKAS 300 日落夜景</strong><p>天王寺站 → HARUKAS 16F → 58–60F｜看日落與夜景 60–90 分；日落約 16:59｜前售 ¥1,980／人（兩人 ¥3,960）</p><p>Harden 必去。最晚 1/2 網路預購。看完夜景可在阿倍野吃晚餐。</p></li><li><strong>18:30 天王寺晚餐 → 心齋橋</strong><p>天王寺 → 御堂筋線 → 心齋橋 → 飯店｜地鐵約 15 分；含步行約 30 分｜約 ¥240／人</p><p>在阿倍野或天王寺吃簡單晚餐，搭御堂筋線回心齋橋。</p></li></ol></section><section class="print-day"><h2>1/4（一） 神戶布引與港邊</h2><p>上午搭布引纜車上山，在咖啡廳看街景與海，下山後吃午餐，再沿港邊走到 Harborland。</p><ol><li><strong>09:00 心齋橋 → 新神戶</strong><p>飯店 → 阪神大阪難波 → 神戶三宮 → 神戶市營地下鐵新神戶｜步行約 15–20 分；阪神快速急行約 42 分；地下鐵 2 分｜阪神 ¥420＋地下鐵 ¥210／人單程</p><p>到三宮後轉地下鐵往新神戶，出站步行約 5 分到布引纜車山麓站。</p></li><li><strong>10:30 布引香草園纜車與山上咖啡</strong><p>新神戶 → ハーブ園山麓駅 → 纜車約 10 分 → 山頂駅｜山上停留約 90–120 分｜纜車往返含入園 ¥2,500／人，兩人 ¥5,000；咖啡另計</p><p>冬季上山末班 16:45、下山末班 17:15。山上咖啡 10:30–16:30。強風會停駛。</p></li><li><strong>12:50 下山 → 三宮午餐</strong><p>山頂駅 → 纜車下山 → 新神戶 → 地下鐵三宮｜下山與轉乘約 25–35 分｜全日餐費估 ¥6,500–10,500／兩人；山上咖啡與高價神戶牛另估</p><p>午餐在三宮吃。想吃神戶牛先預約平日午餐。</p></li><li><strong>14:15 南京町、舊居留地</strong><p>三宮 → 元町南京町 → 舊居留地｜步行約 12–18 分到南京町，再往海側約 8–15 分｜街區免費，購物另計</p><p>短停後往海側走。時間不夠就直接去美利堅公園。</p></li><li><strong>15:10 美利堅公園・BE KOBE</strong><p>舊居留地 → 美利堅公園 → 神戶港塔｜步行約 10–15 分｜公園免費；港塔可選 ¥1,000／人</p><p>1/4 日落約 17:01。港塔要指定時段。</p></li><li><strong>16:20 Harborland／MOSAIC 海邊散步</strong><p>美利堅公園 → 海港步道 → Harborland umie MOSAIC｜步行約 15–20 分｜商場及戶外免費；餐費另計</p><p>傍晚沿港邊走到 MOSAIC，反望港塔。</p></li><li><strong>18:15 神戶三宮 → 阪神大阪難波</strong><p>Harborland → 阪神神戶三宮 → 大阪難波 → 飯店｜走到三宮約 20–25 分；快速急行約 42 分｜阪神回程 ¥420／人</p><p>平日往難波的快速急行從阪神神戶三宮發車。不要在元町等這班車。</p></li></ol></section><section class="print-day"><h2>1/5（二） 大阪城半日與回台</h2><p>哈頓退房寄行李，上午大阪城天守與大阪城公園，13:45 前取行李，搭南海 Rapi:t 到關西 T1。</p><ol><li><strong>09:00 哈頓飯店退房、寄行李</strong><p>飯店櫃檯｜最晚 11:00 退房｜住宿依訂單</p><p>退房後寄放行李。從心齋橋站搭地鐵去大阪城。</p></li><li><strong>09:30 心齋橋 → 谷町四丁目 → 大阪城</strong><p>心齋橋 M19 → 本町 M18／C16 → 谷町四丁目 C18 → 大手門｜含地鐵和步行約 35–50 分｜約 ¥240／人</p><p>心齋橋站搭御堂筋線到本町，轉中央線到谷町四丁目，再走大手門進城。</p></li><li><strong>10:15 大阪城天守閣</strong><p>大手門 → 天守閣｜天守留 60–80 分｜天守＋石垣館單買 ¥1,200／人（舊資料）</p><p>Harden 必去。1/5 天守閣應已開（舊筆記：1/2 起開放，出發前核對）。</p></li><li><strong>11:45 大阪城公園散步</strong><p>天守閣 → 城公園外圍｜約 45–60 分｜免費</p><p>你的必去。走護城河與石垣，簡單散步。</p></li><li><strong>12:45 午餐 → 回飯店取行李</strong><p>谷町四丁目 → 心齋橋 → 飯店｜含午餐與地鐵約 60–75 分｜午餐約 ¥1,500–3,000／兩人</p><p>午餐簡單吃，13:45 前取行李。</p></li><li><strong>14:00 四ツ橋 → 南海難波 → 關西 T1</strong><p>四ツ橋 Y14 → なんば Y15 → 南海難波 3F → 關西空港站 → T1 4F｜飯店至南海月台預留 20–30 分；Rapi:t 約 36–37 分｜Rapi:t 數位 ¥1,410＋地鐵約 ¥190／人</p><p>取行李後從四ツ橋站搭一站到難波，跟 NANKAI 標誌到 3F 北改札。15:05 目標班次，15:35 備案。</p></li><li><strong>16:25 Tigerair IT213 報到</strong><p>KIX T1 4F｜約 1.5 小時｜託運另計</p><p>櫃檯 16:25–18:10；閘門起飛前 10 分關。託運須 14:55 前已購買。</p></li><li><strong>18:55 IT213 起飛 → TPE 21:20</strong><p>KIX → TPE T1｜約 3h25m｜依訂單</p><p>台灣虎航；1/5 指定班次查價顯示飛行約 3 小時 25 分。</p></li></ol></section></section>
         <section class="prep-briefing-section" id="prep-briefing">
           <div class="section-heading">
             <div><h2>行前準備</h2></div>
@@ -1964,7 +1965,8 @@ textarea {
           </section>
         </details>
 
-<section id="harden" class="hardens" aria-labelledby="harden-heading"><h2 id="harden-heading">Harden認為必去</h2><div class="harden-grid"><article class="harden-region"><h3>京都<span>1/4（一）</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-1"><strong>伏見稻荷本殿</strong><span>09:25　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-3"><strong>清水寺</strong><span>12:00　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-5"><strong>嵐山</strong><span>14:50　›</span></a></article><article class="harden-region"><h3>大阪<span>1/3（日）</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-4"><strong>HARUKAS 300</strong><span>15:20　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-0"><strong>大阪城</strong><span>09:30　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-2"><strong>梅田藍天大樓</strong><span>13:10　›</span></a></article></div></section>
+<section id="harden" class="hardens" aria-labelledby="harden-heading"><h2 id="harden-heading">Harden認為必去</h2><div class="harden-grid"><article class="harden-region"><h3>京都<span>1/2、1/3</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-1"><strong>伏見稻荷</strong><span>07:15　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-4"><strong>清水寺</strong><span>11:00　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-4"><strong>嵐山</strong><span>12:30　›</span></a></article><article class="harden-region"><h3>大阪<span>1/2、1/3、1/5</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-6"><strong>HARUKAS 300</strong><span>15:45　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d6" data-harden-stop="d6-2"><strong>大阪城</strong><span>10:15　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-12"><strong>梅田藍天大樓</strong><span>19:15　›</span></a></article><article class="harden-region"><h3>神戶<span>1/4（一）</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-1"><strong>布引香草園</strong><span>10:30　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-3"><strong>南京町</strong><span>14:15　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-4"><strong>美利堅公園</strong><span>15:10　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d5" data-harden-stop="d5-5"><strong>Harborland 港景</strong><span>16:20　›</span></a></article></div></section>
+        <section id="mine" class="hardens" aria-labelledby="mine-heading"><h2 id="mine-heading">我的必去</h2><div class="harden-grid"><article class="harden-region"><h3>京都<span>1/2、1/3</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d4" data-harden-stop="d4-0"><strong>金閣寺</strong><span>06:45　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-7"><strong>哲學之道</strong><span>14:40　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-9"><strong>銀閣寺</strong><span>15:45　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-6"><strong>祇園・花見小路</strong><span>13:30　›</span></a></article><article class="harden-region"><h3>大阪<span>12/31、1/2、1/5</span></h3><a class="harden-link" href="#itinerary" data-harden-day="d1" data-harden-stop="d1-2"><strong>中之島</strong><span>09:15　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d1" data-harden-stop="d1-3"><strong>堀江</strong><span>11:00　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d1" data-harden-stop="d1-4"><strong>美國村</strong><span>12:15　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d1" data-harden-stop="d1-5"><strong>道頓堀</strong><span>13:30　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d6" data-harden-stop="d6-3"><strong>大阪城公園</strong><span>11:45　›</span></a><a class="harden-link" href="#itinerary" data-harden-day="d3" data-harden-stop="d3-13"><strong>HEP FIVE 摩天輪</strong><span>21:00　›</span></a></article></div></section>
         <section class="trip-visual-section planner-layout" id="itinerary">
           <div class="section-heading">
             <div>
@@ -2066,7 +2068,7 @@ textarea {
         </details>
 
         <footer class="page-footer">
-          <span>2026/12/02 預覽版。行程時間以當地時間表示，票券與年節營業依憑證及官方公告。</span>
+          <span>2026/12/22 更新：1/4 改神戶布引與港邊。行程時間以當地時間表示，票券與年節營業依憑證及官方公告。</span>
         </footer>
       </main>
     </div>
@@ -2089,7 +2091,7 @@ const itinerary = [
     "id": "d1",
     "date": "12/31（四）",
     "title": "環球跨年",
-    "summary": "樂桃清晨抵關西 T2。先寄行李，逛黑門市場和心齋橋 GU／UNIQLO，晚間進環球看煙火。",
+    "summary": "樂桃清晨抵關西 T2。先寄行李，白天走中之島、堀江、美國村、道頓堀，晚間進環球看煙火。",
     "stats": [
       "MM030 抵達 05:30",
       "17:00 出發往環球",
@@ -2125,53 +2127,67 @@ const itinerary = [
         "status": "planned"
       },
       {
-        "time": "09:00",
-        "title": "黑門市場早餐",
-        "category": "food",
-        "route": "飯店 → 黑門市場 → 心齋橋筋",
-        "eta": "步行約 20–25 分；市場到心齋橋筋約 15–20 分",
-        "price": "早餐約 ¥2,000–4,000／兩人",
-        "description": "先吃海鮮、熟食或簡單早餐。各攤年末時間以店家公告為準。",
-        "place": "黒門市場 大阪",
-        "transit": "飯店 → 黑門市場 → 心齋橋筋",
+        "time": "09:15",
+        "title": "中之島（公園、中央公會堂、市役所）",
+        "category": "heritage",
+        "route": "四ツ橋 → 四つ橋線 → 肥後橋 → 中之島公園",
+        "eta": "地鐵約 5–8 分（推論）；散步約 60–75 分",
+        "price": "地鐵約 ¥190／人",
+        "description": "你的優先景點。早上人少，河景與紅磚中央公會堂好拍。冬季玫瑰園多半沒花，主要走河岸與橋。",
+        "place": "中之島公園 大阪",
+        "transit": "Suica 可刷。",
         "booking": "—",
-        "note": "—",
+        "note": "營業與開放時間未查；室外景點為主。",
         "status": "planned"
       },
       {
         "time": "11:00",
-        "title": "心齋橋 GU／UNIQLO",
+        "title": "堀江",
         "category": "shopping",
-        "route": "黑門 → 心齋橋筋 2-1-17 → 可選旗艦店 1-2-17",
-        "eta": "店到店步行；旗艦店另約 5–8 分",
+        "route": "中之島 → 四つ橋線 → 四ツ橋站附近 → 堀江",
+        "eta": "地鐵約 5–8 分；逛街約 60 分",
         "price": "購物另計",
-        "description": "GU 心齋橋店與 UNIQLO 心齋橋筋商店街店同地址。時間以 11:00 暫抓，出發前複核 12/31 特別營業。",
-        "place": "GU 心斎橋店 2-1-17",
-        "transit": "黑門 → 心齋橋筋 2-1-17 → 可選旗艦店 1-2-17",
+        "description": "你的優先景點。小店與咖啡店多數 11:00 前後才開，離哈頓飯店很近。",
+        "place": "堀江 大阪",
+        "transit": "—",
         "booking": "—",
-        "note": "—",
+        "note": "12/31 各店營業時間待確認。",
         "status": "planned"
       },
       {
         "time": "12:15",
-        "title": "心齋橋 PARCO 午餐",
-        "category": "food",
-        "route": "GU／UNIQLO → 心齋橋 PARCO B2F",
-        "eta": "步行約 5–10 分",
-        "price": "午餐約 ¥1,500–2,500／兩人",
-        "description": "霓虹食堂街吃大阪燒、烏龍麵或定食。",
-        "place": "心斎橋PARCO",
-        "transit": "GU／UNIQLO → 心齋橋 PARCO B2F",
+        "title": "美國村",
+        "category": "shopping",
+        "route": "堀江 → 美國村（三角公園一帶）",
+        "eta": "步行約 10–15 分；逛約 60 分",
+        "price": "購物另計",
+        "description": "你的優先景點。三角公園、橘街一帶街拍與小店。",
+        "place": "美國村 大阪",
+        "transit": "—",
         "booking": "—",
-        "note": "若上午排隊，午餐後直接回飯店。",
+        "note": "12/31 各店營業時間待確認。",
+        "status": "planned"
+      },
+      {
+        "time": "13:30",
+        "title": "道頓堀・午餐",
+        "category": "food",
+        "route": "美國村 → 心齋橋筋 → 戎橋 → 道頓堀",
+        "eta": "步行約 10–15 分；午餐加拍照約 90 分",
+        "price": "午餐約 ¥1,500–3,000／兩人",
+        "description": "你的優先景點。固力果招牌、戎橋、章魚燒或大阪燒擇一，不必排名店。",
+        "place": "道頓堀 大阪",
+        "transit": "—",
+        "booking": "—",
+        "note": "白天人潮大；晚上風景更好但晚上已排環球。",
         "status": "planned"
       },
       {
         "time": "15:00",
         "title": "哈頓飯店入住",
         "category": "transport",
-        "route": "心齋橋站 → 飯店",
-        "eta": "步行約 5 分；若從梅田回程約 30–45 分",
+        "route": "道頓堀 → 心齋橋筋 → 哈頓飯店",
+        "eta": "步行約 20–25 分",
         "price": "五晚房價待填",
         "description": "辦好入住後休息、充電，17:00 左右出門。",
         "place": "Hearton Hotel Shinsaibashi Nagahoridori",
@@ -2309,107 +2325,220 @@ const itinerary = [
   {
     "id": "d3",
     "date": "1/2（六）",
-    "title": "神戶一日遊",
-    "summary": "北野看異人館街，走回三宮吃神戶牛或到南京町吃小食，下午沿港邊走到 Harborland 看夜景。",
+    "title": "京都東線和服日＋梅田夜景",
+    "summary": "一早伏見稻荷，再到清水寺／祇園一帶租和服，走清水寺、二年坂三年坂、花見小路，最後走哲學之道到銀閣寺，17:45 前還和服，晚上搭阪急到梅田看藍天大樓夜景。",
     "stats": [
-      "09:00 出門",
-      "北野 → 南京町 → 神戶港"
+      "05:45 出發",
+      "約 09:45 租和服",
+      "19:15 梅田夜景（視營業）"
     ],
     "stops": [
       {
-        "time": "09:00",
-        "title": "心齋橋 → 阪神神戶三宮",
+        "time": "05:45",
+        "title": "心齋橋 → 京阪伏見稻荷",
         "category": "transport",
-        "route": "飯店 → 阪神大阪難波 → 神戶三宮 HS32",
-        "eta": "步行約 15–20 分；快速急行約 40–50 分",
-        "price": "阪神約 ¥420／人單程",
-        "description": "到阪神大阪難波找往「神戸三宮」的快速急行，直達班次優先。",
-        "place": "阪神 神戸三宮駅",
-        "transit": "用 Suica／ICOCA 進出閘；年節班次看阪神時刻表。",
+        "route": "心齋橋 → 淀屋橋 → 京阪特急 → 丹波橋 → 伏見稻荷",
+        "eta": "約 75–95 分（舊版估時）",
+        "price": "大阪地鐵約 ¥190＋京阪 ¥490／人",
+        "description": "用大阪早班車，早到先拜伏見稻荷再租和服。",
+        "place": "伏見稻荷大社",
+        "transit": "Suica 可刷。",
         "booking": "—",
-        "note": "—",
+        "note": "首班車時間需出發前查。",
         "status": "planned"
       },
       {
-        "time": "10:15",
-        "title": "北野異人館街",
+        "time": "07:15",
+        "title": "伏見稻荷千本鳥居",
         "category": "heritage",
-        "route": "阪神神戶三宮 → 北野坂 → 北野町廣場",
-        "eta": "上坡步行約 18–25 分",
-        "price": "街區免費；個別館舍另購",
-        "description": "逛北野坂、北野町廣場，風見雞館優先看外觀；各館新年營業依公告。",
-        "place": "北野異人館街 神戸",
-        "transit": "阪神神戶三宮 → 北野坂 → 北野町廣場",
+        "route": "京阪伏見稻荷站 → 本殿 → 千本鳥居 → 回站",
+        "eta": "約 90–120 分，視走到哪裡",
+        "price": "免費",
+        "description": "Harden 必去。1/2 還在新年假期，初詣人潮可能很多，7:15 人相對少。走到四ツ辻就折返，保留力氣給和服行程。",
+        "place": "伏見稻荷大社",
+        "transit": "—",
         "booking": "—",
-        "note": "—",
+        "note": "Harden 必去。",
         "status": "planned"
       },
       {
-        "time": "11:45",
-        "title": "三宮神戶牛午餐／南京町小食",
+        "time": "09:15",
+        "title": "京阪 → 祇園四條／清水五条 → 和服店",
+        "category": "transport",
+        "route": "伏見稻荷 → 京阪 → 清水五条或祇園四條 → 和服店",
+        "eta": "約 20–30 分",
+        "price": "京阪約 ¥210／人",
+        "description": "到清水寺或祇園一帶的和服店。Kyokomachi 年節每天 9:00–18:00；Gion Kimono CASA 休到 1/4，不能選。",
+        "place": "清水寺 和服 租借",
+        "transit": "—",
+        "booking": "先預約和服雙人方案。",
+        "note": "1/2 店家營業出發前電話確認。",
+        "status": "needs"
+      },
+      {
+        "time": "09:45",
+        "title": "和服體驗（雙人）",
+        "category": "heritage",
+        "route": "和服店挑選與著裝",
+        "eta": "著裝約 60–90 分（含髮型）",
+        "price": "雙人方案約 ¥7,600–13,000／兩人",
+        "description": "雙人和服體驗。穿和服走路慢，下午只排東山一帶＋哲學之道，最晚 17:45 前還。",
+        "place": "清水寺 和服 租借",
+        "transit": "—",
+        "booking": "預約、確認歸還時間。",
+        "note": "年節營業待確認。",
+        "status": "needs"
+      },
+      {
+        "time": "11:00",
+        "title": "清水寺・二年坂三年坂",
+        "category": "heritage",
+        "route": "和服店 → 清水寺 → 二年坂 → 三年坂",
+        "eta": "清水寺約 60–75 分；坂道 30 分",
+        "price": "清水寺 ¥500／人",
+        "description": "Harden 必去。拍照人潮多，穿和服排隊會久，保留彈性。",
+        "place": "清水寺",
+        "transit": "—",
+        "booking": "現場購票。",
+        "note": "Harden 必去。",
+        "status": "planned"
+      },
+      {
+        "time": "12:30",
+        "title": "午餐（簡單）",
         "category": "food",
-        "route": "北野 → 三宮 → 元町南京町",
-        "eta": "下坡回三宮 15–20 分；三宮到南京町約 12–18 分",
-        "price": "全日餐費估 ¥6,500–10,500／兩人；高價神戶牛套餐另估",
-        "description": "想吃鐵板神戶牛先確認餐廳與套餐，或到南京町吃豬肉包、點心。",
-        "place": "南京町 神戸",
-        "transit": "北野 → 三宮 → 元町南京町",
+        "route": "三年坂 → 祇園方向",
+        "eta": "約 45–60 分",
+        "price": "約 ¥1,500–3,000／兩人",
+        "description": "在祇園或八坂神社附近吃蕎麥麵、定食或外帶。年節京都不少小餐廳 1/4 前休。",
+        "place": "祇園 京都",
+        "transit": "—",
         "booking": "—",
         "note": "—",
         "status": "planned"
       },
       {
-        "time": "13:15",
-        "title": "南京町、舊居留地",
-        "category": "shopping",
-        "route": "南京町廣場 → 元町商店街 → 舊居留地",
-        "eta": "步行約 8–15 分",
-        "price": "街區免費，購物另計",
-        "description": "從南京町往海側走，沿路看石造商館與街景。",
-        "place": "神戸旧居留地",
-        "transit": "南京町廣場 → 元町商店街 → 舊居留地",
-        "booking": "—",
-        "note": "—",
-        "status": "planned"
-      },
-      {
-        "time": "14:30",
-        "title": "美利堅公園・BE KOBE",
+        "time": "13:30",
+        "title": "祇園・花見小路・八坂神社",
         "category": "heritage",
-        "route": "舊居留地 → 美利堅公園 → 神戶港塔",
-        "eta": "步行約 10–15 分",
-        "price": "公園免費；港塔可選 ¥1,000／人",
-        "description": "拍港景與 BE KOBE；若上港塔，展望樓層 ¥1,000、含頂樓 ¥1,200／人，指定時段。",
-        "place": "メリケンパーク 神戸",
-        "transit": "舊居留地 → 美利堅公園 → 神戶港塔",
-        "booking": "港塔可先買指定時段，現場有空位才售當日票。",
-        "note": "—",
-        "status": "planned"
-      },
-      {
-        "time": "16:20",
-        "title": "Harborland／MOSAIC 港景晚餐",
-        "category": "night",
-        "route": "美利堅公園 → 海港步道 → Harborland umie MOSAIC",
-        "eta": "步行約 15–20 分",
-        "price": "商場及戶外免費；餐費另計",
-        "description": "傍晚從 MOSAIC 反望港塔，吃完晚餐再回大阪。",
-        "place": "神戸ハーバーランド umie MOSAIC",
-        "transit": "美利堅公園 → 海港步道 → Harborland umie MOSAIC",
+        "route": "八坂神社 → 花見小路",
+        "eta": "步行約 45–60 分",
+        "price": "免費",
+        "description": "你的必去。穿和服逛花見小路。",
+        "place": "花見小路 祇園",
+        "transit": "—",
         "booking": "—",
+        "note": "你的必去。",
+        "status": "planned"
+      },
+      {
+        "time": "14:40",
+        "title": "祇園 → 哲學之道南端",
+        "category": "transport",
+        "route": "祇園 → 市巴士或計程車 → 若王子橋／南禪寺方向",
+        "eta": "約 20–30 分（推論）",
+        "price": "巴士 ¥230／人；計程車另計",
+        "description": "穿和服走路慢，建議搭車到哲學之道南端。",
+        "place": "哲學之道 京都",
+        "transit": "—",
+        "booking": "—",
+        "note": "路線與班次出發前查。",
+        "status": "planned"
+      },
+      {
+        "time": "15:00",
+        "title": "哲學之道",
+        "category": "heritage",
+        "route": "若王子橋 → 哲學之道 → 銀閣寺道",
+        "eta": "步行約 30–40 分",
+        "price": "免費",
+        "description": "你的必去。從南往北走，終點是銀閣寺。冬季人少，樹林和疏水道很好拍。",
+        "place": "哲學之道 京都",
+        "transit": "—",
+        "booking": "—",
+        "note": "你的必去。",
+        "status": "planned"
+      },
+      {
+        "time": "15:45",
+        "title": "銀閣寺",
+        "category": "heritage",
+        "route": "銀閣寺道 → 銀閣寺",
+        "eta": "約 35–45 分；冬季 16:30 關門",
+        "price": "¥1,000／人",
+        "description": "你的必去。1/1–1/4 開放；冬季 9:00–16:30，建議 15:45 前入場。",
+        "place": "銀閣寺 京都",
+        "transit": "—",
+        "booking": "現場購票。",
+        "note": "你的必去。",
+        "status": "verified"
+      },
+      {
+        "time": "16:45",
+        "title": "銀閣寺 → 還和服",
+        "category": "transport",
+        "route": "銀閣寺道 → 巴士 → 清水寺／祇園",
+        "eta": "約 30–40 分",
+        "price": "巴士 ¥230／人",
+        "description": "17:45 前還到和服店；Kyokomachi 最晚 18:00。若趕不上，改搭計程車。",
+        "place": "清水寺 和服 租借",
+        "transit": "—",
+        "booking": "先確認歸還時間。",
         "note": "—",
         "status": "planned"
       },
       {
-        "time": "18:45",
-        "title": "元町 → 阪神大阪難波",
+        "time": "18:00",
+        "title": "祇園 → 阪急河原町 → 大阪梅田",
         "category": "transport",
-        "route": "Harborland → 阪神元町 → 神戶三宮 → 大阪難波 → 飯店",
-        "eta": "到元町步行約 15–25 分；鐵路約 45–55 分",
-        "price": "按阪神站間車資，兩人往返先抓 ¥1,680",
-        "description": "元町搭往大阪方向列車，必要時在神戶三宮轉難波方向快速急行；難波再步行回飯店。",
-        "place": "阪神 元町駅",
-        "transit": "Harborland → 阪神元町 → 神戶三宮 → 大阪難波 → 飯店",
+        "route": "祇園四條 → 步行過鴨川 → 阪急河原町 → 阪急京都線特急 → 大阪梅田",
+        "eta": "步行約 7–10 分；阪急特急約 45 分（推論）",
+        "price": "阪急約 ¥410／人",
+        "description": "換回平常衣服後直接去梅田，不回飯店。",
+        "place": "阪急大阪梅田駅",
+        "transit": "Suica 可刷。",
+        "booking": "—",
+        "note": "若太累，也可改搭阪急回難波，不看夜景。",
+        "status": "optional"
+      },
+      {
+        "time": "19:15",
+        "title": "梅田藍天大樓空中庭園夜景",
+        "category": "night",
+        "route": "阪急梅田 → 梅田藍天大樓",
+        "eta": "步行約 15–20 分；展望台留 45–60 分（22:00 停止入場）",
+        "price": "一般 ¥2,000／人",
+        "description": "Harden 必去。官網平常營業 9:30–22:30。1/2 年始營業待確認，沒開就改在梅田吃晚餐後回飯店。",
+        "place": "梅田藍天大樓 空中庭園展望台",
+        "transit": "—",
+        "booking": "出發前查官網 1/2 是否照常營業。",
+        "note": "Harden 必去。",
+        "status": "needs"
+      },
+      {
+        "time": "21:00",
+        "title": "HEP FIVE 摩天輪（選配）",
+        "category": "night",
+        "route": "藍天大樓 → HEP FIVE",
+        "eta": "步行約 15–20 分；摩天輪約 15 分",
+        "price": "摩天輪約 ¥1,000／人（舊資料，待確認）",
+        "description": "摩天輪平常 11:00–22:45（最後上車）。LUCUA 購物 20:30 關，到梅田時已來不及，只留摩天輪。",
+        "place": "HEP FIVE",
+        "transit": "—",
+        "booking": "年末年始營業時間待確認。",
+        "note": "你的必去：HEP FIVE（LUCUA 來不及）。",
+        "status": "optional"
+      },
+      {
+        "time": "21:45",
+        "title": "梅田 → 心齋橋回飯店",
+        "category": "transport",
+        "route": "梅田 → 御堂筋線 → 心齋橋 → 飯店",
+        "eta": "地鐵約 5 分；含步行約 25 分",
+        "price": "約 ¥240／人",
+        "description": "搭御堂筋線回心齋橋，走回哈頓飯店。",
+        "place": "Hearton Hotel Shinsaibashi Nagahoridori",
+        "transit": "—",
         "booking": "—",
         "note": "—",
         "status": "planned"
@@ -2419,242 +2548,232 @@ const itinerary = [
   {
     "id": "d4",
     "date": "1/3（日）",
-    "title": "大阪周遊卡",
-    "summary": "09:30 心齋橋出發。大阪城 → 梅田藍天大樓 → HARUKAS 300 → 新世界，晚餐吃八重勝。",
+    "title": "京都西線＋HARUKAS 夜景",
+    "summary": "一早到京都看金閣寺，再去嵐山（天龍寺、竹林、渡月橋），傍晚回大阪天王寺看 HARUKAS 300 日落夜景。",
     "stats": [
-      "09:30 出門",
-      "藍天大樓 15:00 前驗票",
-      "HARUKAS 300 另購"
+      "06:45 出發",
+      "09:00 金閣寺開門",
+      "約 16:00 HARUKAS 300"
     ],
     "stops": [
       {
-        "time": "09:30",
-        "title": "大阪城天守與豐臣石垣館",
-        "category": "heritage",
-        "status": "planned",
-        "description": "哈頓飯店走到心齋橋站約 5 分，搭御堂筋線到本町轉中央線。",
-        "route": "飯店 → 心齋橋 M19 → 本町 M18／C16 → 谷町四丁目 C18 → 大手門 → 天守閣",
-        "eta": "含地鐵和步行約 35–50 分，到城後留約 80–95 分",
-        "price": "周遊卡兩人 ¥7,000；天守＋石垣館單買 ¥1,200／人",
-        "transit": "進第一站前啟用大阪周遊卡。地鐵掃票券 QR；天守及石垣館現場驗票。",
+        "time": "06:45",
+        "title": "心齋橋 → 梅田 → 京都 → 金閣寺",
+        "category": "transport",
+        "route": "心齋橋 → 御堂筋線梅田 → JR 京都線新快速 → 京都站 → 市巴士 205 → 金閣寺道",
+        "eta": "含轉乘約 2 小時（推論）",
+        "price": "地鐵＋JR 約 ¥820／人；巴士 ¥230／人",
+        "description": "金閣寺 9:00 開門，目標 9:00 前到門口。京都站巴士站排隊時間要多抓。",
+        "place": "金閣寺 京都",
+        "transit": "全程刷 Suica／ICOCA。",
         "booking": "—",
-        "note": "—",
-        "place": "大阪城天守閣",
-        "image": "images/osaka_castle.jpg"
+        "note": "出發前查 205 時刻。",
+        "status": "planned"
       },
       {
-        "time": "11:55",
-        "title": "大阪城 → 梅田｜牛筋蔥燒午餐",
+        "time": "09:00",
+        "title": "金閣寺",
+        "category": "heritage",
+        "route": "金閣寺道 → 鹿苑寺 → 金閣",
+        "eta": "參觀約 45–60 分",
+        "price": "¥500／人",
+        "description": "1/1–1/4 照常開放，9:00–17:00（已查）。你的必去。",
+        "place": "金閣寺 京都",
+        "transit": "—",
+        "booking": "現場購票。",
+        "note": "你的必去。",
+        "status": "verified"
+      },
+      {
+        "time": "10:15",
+        "title": "金閣寺 → 嵐山",
+        "category": "transport",
+        "route": "金閣寺道 → 北野白梅町（巴士）→ 京福電鐵 → 嵐山；或回京都站轉 JR 嵯峨野線",
+        "eta": "約 60–80 分（推論，請在出發前以乘換案內核對）",
+        "price": "約 ¥460／人（暫估）",
+        "description": "兩個路線都可行，擇人潮少的搭。若巴士排太久，改計程車到京都站或嵐山。",
+        "place": "嵐山 京都",
+        "transit": "Suica 可刷巴士與京福電鐵。",
+        "booking": "—",
+        "note": "路線尚未驗證。",
+        "status": "planned"
+      },
+      {
+        "time": "11:30",
+        "title": "渡月橋・午餐",
         "category": "food",
-        "status": "planned",
-        "description": "大阪城看完搭谷町線到東梅田，午餐吃やまもと牛筋蔥燒；候位太長就吃附近簡餐。",
-        "route": "大阪城 → 谷町四丁目 T23 → 東梅田 T20 → 梅田午餐",
-        "eta": "電車約 7 分；含步行約 30–40 分",
-        "price": "車資含周遊卡；全日餐飲抓 ¥6,500–9,000／兩人",
-        "transit": "回谷町四丁目站搭谷町線到東梅田，午餐吃牛筋蔥燒，餐後直接去梅田藍天大樓。",
+        "route": "嵐山站 → 渡月橋 → 桂川河畔",
+        "eta": "步行約 10–15 分；午餐 45–60 分",
+        "price": "午餐約 ¥1,500–3,000／兩人",
+        "description": "先走渡月橋拍照，再午餐或吃和菓子。",
+        "place": "渡月橋 京都",
+        "transit": "—",
         "booking": "—",
-        "note": "午餐若排隊，改吃簡餐，先保留藍天大樓 15:00 前入場。",
-        "place": "HEP FIVE",
-        "image": "images/umeda.jpg"
-      },
-      {
-        "time": "13:10",
-        "title": "梅田藍天大樓・空中庭園展望台",
-        "category": "heritage",
-        "route": "東梅田午餐 → JR 大阪站北側 → 梅田藍天大樓",
-        "eta": "東梅田步行約 15–20 分；展望台留約 45–60 分",
-        "price": "大阪周遊卡 15:00 前入場；一般 ¥2,000／人",
-        "description": "吃完午餐直接去空中庭園，目標 13:10 到，15:00 前憑周遊卡驗票。",
-        "place": "梅田スカイビル",
-        "transit": "東梅田午餐 → JR 大阪站北側 → 梅田藍天大樓",
-        "booking": "—",
-        "note": "15:00 後憑卡為一般票價九折，兩人約 ¥3,600。遇排隊先取消摩天輪或梅北公園。",
-        "status": "planned",
-        "image": "images/umeda.jpg"
-      },
-      {
-        "time": "14:25",
-        "title": "梅田加碼｜HEP FIVE 或梅北公園",
-        "category": "heritage",
-        "status": "optional",
-        "description": "空中庭園順利走完才加碼。HEP FIVE 與梅北公園二選一；14:55 前往梅田站。",
-        "route": "藍天大樓 → 梅北公園／HEP FIVE → 梅田 M16",
-        "eta": "園區步行約 10–20 分；摩天輪另留候位與搭乘約 15 分",
-        "price": "周遊卡涵蓋；單買 ¥1,000／人",
-        "transit": "HEP FIVE 7F 驗大阪周遊卡。若候位長，散步梅北公園後直接去天王寺。",
-        "place": "HEP FIVE 観覧車",
-        "note": "把 HARUKAS 傍晚景色留在主行程。",
-        "booking": "—"
-      },
-      {
-        "time": "15:20",
-        "title": "梅田 → 天王寺・HARUKAS 300",
-        "category": "night",
-        "status": "planned",
-        "description": "御堂筋線搭到天王寺，預計約 16:00 到展望台入口，留 60–90 分鐘看傍晚景色。",
-        "route": "梅田 → 天王寺 → HARUKAS 300",
-        "eta": "車程約 15 分；含步行 25–40 分",
-        "price": "網路前售 ¥1,980／人，兩人 ¥3,960",
-        "transit": "大阪 Metro 梅田 M16 搭御堂筋線往天王寺／なかもず，在天王寺 M23 下車。依「あべのハルカス」指標走往近鐵百貨 B1F，搭展望台專用動線至 16F 售票／入口，再上展望台。",
-        "booking": "前一天於官網購買 ¥1,980；同日原價 ¥2,200（票價頁可確認其他優惠）。",
         "note": "—",
-        "place": "あべのハルカス 300",
-        "image": "images/harukas.jpg"
+        "status": "planned"
       },
       {
-        "time": "17:30",
-        "title": "新世界・通天閣一般展望台",
+        "time": "12:30",
+        "title": "天龍寺庭園・竹林小徑",
+        "category": "heritage",
+        "route": "渡月橋 → 天龍寺 → 北門 → 竹林小徑",
+        "eta": "庭園 45 分，竹林 20–30 分",
+        "price": "天龍寺庭園 ¥500／人；竹林免費",
+        "description": "Harden 必去（嵐山）。天龍寺庭園 16:50 最後受理；13:45 前離開嵐山，趕傍晚的 HARUKAS。",
+        "place": "天龍寺 京都",
+        "transit": "—",
+        "booking": "現場購票。",
+        "note": "Harden 必去。",
+        "status": "planned"
+      },
+      {
+        "time": "14:00",
+        "title": "嵐山 → 天王寺",
+        "category": "transport",
+        "route": "JR 嵯峨嵐山 → 京都 → 大阪 → 大阪環狀線 → 天王寺",
+        "eta": "約 90 分（推論）",
+        "price": "約 ¥1,000–1,200／人（暫估）",
+        "description": "14:00 前離開，才趕得上傍晚日落。",
+        "place": "あべのハルカス",
+        "transit": "JR 全程可刷 Suica／ICOCA。",
+        "booking": "—",
+        "note": "若 JR 路線來不及，直接搭計程車到京都站。",
+        "status": "planned"
+      },
+      {
+        "time": "15:45",
+        "title": "HARUKAS 300 日落夜景",
         "category": "night",
-        "status": "planned",
-        "description": "從 HARUKAS 步行到新世界、拍通天閣招牌街。用周遊卡到現場換一般展望台時段票。等候時逛ジャンジャン橫丁，時段太晚可保留外觀拍照。",
-        "route": "天王寺 → 新世界 → 通天閣",
-        "eta": "步行約 15–20 分；街區與展望台留約 60–90 分",
-        "price": "一般展望台周遊卡涵蓋；1/3 現金票 ¥1,800／人",
-        "transit": "從 HARUKAS 下到天王寺站一帶，循天王寺公園「てんしば」與新世界方向步行，經動物園前／ジャンジャン橫丁到通天閣。",
-        "place": "通天閣",
-        "booking": "現場換指定時段。",
-        "note": "先拿通天閣時段票；若時段會擠壓八重勝用餐，換近一點的時段或保留外觀拍照。",
-        "image": "images/tsutenkaku.jpg"
+        "route": "天王寺站 → HARUKAS 16F → 58–60F",
+        "eta": "看日落與夜景 60–90 分；日落約 16:59",
+        "price": "前售 ¥1,980／人（兩人 ¥3,960）",
+        "description": "Harden 必去。最晚 1/2 網路預購。看完夜景可在阿倍野吃晚餐。",
+        "place": "あべのハルカス 300",
+        "transit": "—",
+        "booking": "最晚 1/2 買前售。",
+        "note": "Harden 必去。",
+        "status": "needs"
       },
       {
         "time": "18:30",
-        "title": "八重勝串炸 → 心齋橋",
-        "category": "food",
-        "status": "planned",
-        "description": "在ジャンジャン橫丁現場候位，點牛串、どて焼與當日炸物。候位超過約 40 分、或遇年節休店，就改同一條巷子的串炸達摩。",
-        "route": "通天閣 → 八重勝 → 動物園前 → 心齋橋",
-        "eta": "通天閣步行約 5–8 分；餐後回難波含步行約 20–30 分",
-        "price": "餐費估 ¥4,000–6,000／兩人；回程地鐵含周遊卡",
-        "transit": "餐後至動物園前 M22，搭御堂筋線往梅田方向到心齋橋 M19。若搭船可提早在難波下車。",
-        "place": "八重勝",
-        "booking": "現場候位，1/3 年始時間待店家確認（06-6643-6332）。",
-        "note": "想搭道頓堀夜船，可先查周遊卡可用船班及換票名額。"
+        "title": "天王寺晚餐 → 心齋橋",
+        "category": "transport",
+        "route": "天王寺 → 御堂筋線 → 心齋橋 → 飯店",
+        "eta": "地鐵約 15 分；含步行約 30 分",
+        "price": "約 ¥240／人",
+        "description": "在阿倍野或天王寺吃簡單晚餐，搭御堂筋線回心齋橋。",
+        "place": "Hearton Hotel Shinsaibashi Nagahoridori",
+        "transit": "—",
+        "booking": "—",
+        "note": "—",
+        "status": "planned"
       }
     ]
   },
   {
     "id": "d5",
     "date": "1/4（一）",
-    "title": "京都一日遊",
-    "summary": "沿之前順序走伏見稻荷本殿、祇園、清水寺，再跨到嵐山。下午保留竹林與渡月橋，天龍寺視抵達時間。",
+    "title": "神戶布引與港邊",
+    "summary": "上午搭布引纜車上山，在咖啡廳看街景與海，下山後吃午餐，再沿港邊走到 Harborland。",
     "stats": [
-      "08:00 出門",
-      "13:15 離開清水寺",
-      "主線保留嵐山"
+      "09:00 出門",
+      "布引 → 三宮午餐 → 神戶港"
     ],
     "stops": [
       {
-        "time": "08:00",
-        "title": "心齋橋 → 京阪伏見稻荷",
+        "time": "09:00",
+        "title": "心齋橋 → 新神戶",
         "category": "transport",
-        "route": "心齋橋 M19 → 淀屋橋 M17 → 京阪丹波橋 → 伏見稻荷",
-        "eta": "飯店到大社約 75–95 分",
-        "price": "大阪地鐵約 ¥190＋京阪 ¥490／人",
-        "description": "搭御堂筋線到淀屋橋，換京阪特急，丹波橋再換停伏見稻荷的普通或準急。",
-        "place": "伏見稲荷駅 京阪",
-        "transit": "主線回程搭阪急，去程京阪兩段先用 Suica 單刷；若已有京阪一日券可用於京阪段。",
+        "route": "飯店 → 阪神大阪難波 → 神戶三宮 → 神戶市營地下鐵新神戶",
+        "eta": "步行約 15–20 分；阪神快速急行約 42 分；地下鐵 2 分",
+        "price": "阪神 ¥420＋地下鐵 ¥210／人單程",
+        "description": "阪神大阪難波搭往「神戸三宮」的快速急行。到三宮後轉神戶市營地下鐵往新神戶，出站步行約 5 分到布引纜車山麓站。",
+        "place": "新神戸駅",
+        "transit": "用 Suica／ICOCA。新神戶站西側、ANA Crowne Plaza 旁即山麓站。",
+        "booking": "—",
+        "note": "09:00 出門，含轉乘約 10:30 可上纜車。",
+        "status": "planned"
+      },
+      {
+        "time": "10:30",
+        "title": "布引香草園纜車與山上咖啡",
+        "category": "heritage",
+        "route": "新神戶 → ハーブ園山麓駅 → 纜車約 10 分 → 山頂駅",
+        "eta": "山上停留約 90–120 分",
+        "price": "纜車往返含入園 ¥2,500／人，兩人 ¥5,000；咖啡另計",
+        "description": "冬季纜車 09:30 起，上山末班 16:45、下山末班 17:15。山上ザ・ヴェランダ咖啡 10:30–16:30，最後點餐 16:00。可看神戶市街與港。強風或打雷會停駛。",
+        "place": "神戸布引ハーブ園",
+        "transit": "新神戶 → ハーブ園山麓駅 → 纜車約 10 分 → 山頂駅",
+        "booking": "現場購票即可。1/4 在冬季營業期間，2027 年檢修休園從 1/22 開始。",
+        "note": "纜車停駛時：從新神戶步行到北野街區看外觀約 60 分，再回三宮吃午餐，下午照原路線去港邊。",
+        "status": "planned"
+      },
+      {
+        "time": "12:50",
+        "title": "下山 → 三宮午餐",
+        "category": "food",
+        "route": "山頂駅 → 纜車下山 → 新神戶 → 地下鐵三宮",
+        "eta": "下山與轉乘約 25–35 分",
+        "price": "全日餐費估 ¥6,500–10,500／兩人；山上咖啡與高價神戶牛另估",
+        "description": "午餐在三宮吃。想吃神戶牛先預約平日午餐；想省預算就吃定食或南京町小食。",
+        "place": "三宮 神戸",
+        "transit": "山頂駅 → 纜車下山 → 新神戶 → 地下鐵三宮",
+        "booking": "神戶牛平日午餐多數要預約。",
+        "note": "—",
+        "status": "planned"
+      },
+      {
+        "time": "14:15",
+        "title": "南京町、舊居留地",
+        "category": "shopping",
+        "route": "三宮 → 元町南京町 → 舊居留地",
+        "eta": "步行約 12–18 分到南京町，再往海側約 8–15 分",
+        "price": "街區免費，購物另計",
+        "description": "短停南京町後往海側走，沿路看舊居留地石造街景。時間不夠就直接去美利堅公園。",
+        "place": "神戸旧居留地",
+        "transit": "三宮 → 元町南京町 → 舊居留地",
         "booking": "—",
         "note": "—",
         "status": "planned"
       },
       {
-        "time": "09:25",
-        "title": "伏見稻荷本殿",
+        "time": "15:10",
+        "title": "美利堅公園・BE KOBE",
         "category": "heritage",
-        "route": "京阪伏見稻荷站 → 參道 → 大社本殿 → 回站",
-        "eta": "步行每段約 5–10 分，排隊另計",
-        "price": "免費",
-        "description": "參拜本殿後折返，留時間給清水寺與嵐山。",
-        "place": "伏見稲荷大社",
-        "transit": "京阪伏見稻荷站 → 參道 → 大社本殿 → 回站",
-        "booking": "—",
-        "note": "—",
-        "status": "planned",
-        "image": "images/fushimi.jpg"
+        "route": "舊居留地 → 美利堅公園 → 神戶港塔",
+        "eta": "步行約 10–15 分",
+        "price": "公園免費；港塔可選 ¥1,000／人",
+        "description": "拍港景與 BE KOBE。若上港塔，展望樓層 ¥1,000、含頂樓 ¥1,200／人，要指定時段。1/4 日落約 17:01。",
+        "place": "メリケンパーク 神戸",
+        "transit": "舊居留地 → 美利堅公園 → 神戶港塔",
+        "booking": "港塔可先買指定時段，現場有空位才售當日票。",
+        "note": "港塔低層 PORT TERRACE 在 1/4–1/7 公休。",
+        "status": "planned"
       },
       {
-        "time": "10:50",
-        "title": "祇園花見小路・八坂神社",
-        "category": "heritage",
-        "route": "伏見稻荷 → 祇園四條 → 花見小路 → 八坂神社",
-        "eta": "京阪約 9–10 分，步行逛街約 20–35 分",
-        "price": "京阪普通票另計",
-        "description": "保留花見小路與八坂神社，午餐以蕎麥麵、定食或外帶為主，避免長時間候位。",
-        "place": "八坂神社 京都",
-        "transit": "伏見稻荷 → 祇園四條 → 花見小路 → 八坂神社",
-        "booking": "—",
-        "note": "—",
-        "status": "planned",
-        "image": "images/gion.jpg"
-      },
-      {
-        "time": "12:00",
-        "title": "清水寺・二年坂三年坂",
-        "category": "heritage",
-        "route": "八坂神社 → 寧寧之道 → 二年坂 → 三年坂 → 清水寺",
-        "eta": "由八坂神社步行約 25–35 分，寺內跟人潮調整",
-        "price": "¥500／成人",
-        "description": "現場買清水寺票。13:15 目標離開寺院，最晚 13:45 往京都站。",
-        "place": "清水寺 京都",
-        "transit": "八坂神社 → 寧寧之道 → 二年坂 → 三年坂 → 清水寺",
-        "booking": "—",
-        "note": "—",
-        "status": "planned",
-        "image": "images/kiyomizu.jpg"
-      },
-      {
-        "time": "13:15",
-        "title": "清水寺 → 京都站 → JR 嵯峨嵐山",
-        "category": "transport",
-        "route": "下坡至五条坂 → 市巴士 206 京都駅行 → JR 嵯峨野線 → 嵯峨嵐山",
-        "eta": "巴士、JR、候車及步行合計約 60–85 分",
-        "price": "206 約 ¥230＋JR 約 ¥240／人",
-        "description": "五条坂看「京都駅行」方向。京都站跟嵯峨野線標誌，搭往嵯峨嵐山的普通或快速。若巴士排隊太長，改搭計程車到京都站，另計費用。",
-        "place": "JR 嵯峨嵐山駅",
-        "transit": "下坡至五条坂 → 市巴士 206 京都駅行 → JR 嵯峨野線 → 嵯峨嵐山",
+        "time": "16:20",
+        "title": "Harborland／MOSAIC 海邊散步",
+        "category": "night",
+        "route": "美利堅公園 → 海港步道 → Harborland umie MOSAIC",
+        "eta": "步行約 15–20 分",
+        "price": "商場及戶外免費；餐費另計",
+        "description": "傍晚沿港邊走到 MOSAIC，反望港塔。MOSAIC 營業到 2027/1/31，1/4 仍開。吃完晚餐再回大阪。",
+        "place": "神戸ハーバーランド umie MOSAIC",
+        "transit": "美利堅公園 → 海港步道 → Harborland umie MOSAIC",
         "booking": "—",
         "note": "—",
         "status": "planned"
       },
       {
-        "time": "14:50",
-        "title": "嵐山・天龍寺庭園與竹林",
-        "category": "heritage",
-        "route": "JR 嵯峨嵐山站 → 天龍寺 → 北門 → 竹林小徑",
-        "eta": "至天龍寺步行約 13 分；園內和竹林預留 45–70 分",
-        "price": "天龍寺庭園 ¥500／人；竹林免費",
-        "description": "如果晚於 16:10 才抵嵐山，直接走竹林和渡月橋，天龍寺留下次。",
-        "place": "嵐山竹林の小径",
-        "transit": "JR 嵯峨嵐山站 → 天龍寺 → 北門 → 竹林小徑",
-        "booking": "庭園現場票；16:50 最後受理、17:00 閉園。",
-        "note": "—",
-        "status": "planned",
-        "image": "images/arashiyama.jpg"
-      },
-      {
-        "time": "16:25",
-        "title": "渡月橋・桂川河畔",
-        "category": "heritage",
-        "route": "竹林 → 長辻通 → 渡月橋 → 阪急嵐山",
-        "eta": "竹林到橋約 12–18 分，再走約 8–12 分到阪急站",
-        "price": "免費",
-        "description": "走到橋南側往阪急站回大阪，和菓子或咖啡視時間。",
-        "place": "渡月橋",
-        "transit": "竹林 → 長辻通 → 渡月橋 → 阪急嵐山",
-        "booking": "—",
-        "note": "—",
-        "status": "planned"
-      },
-      {
-        "time": "17:15",
-        "title": "阪急嵐山 → 心齋橋",
+        "time": "18:15",
+        "title": "神戶三宮 → 阪神大阪難波",
         "category": "transport",
-        "route": "阪急嵐山 → 桂 → 大阪梅田 → 御堂筋線心齋橋",
-        "eta": "含步行、候車與換乘約 75–90 分",
-        "price": "阪急 ¥410＋大阪地鐵約 ¥240／人",
-        "description": "在桂轉阪急京都線往大阪梅田，出站換御堂筋線，晚餐回心齋橋。",
-        "place": "Hearton Hotel Shinsaibashi Nagahoridori",
-        "transit": "阪急嵐山 → 桂 → 大阪梅田 → 御堂筋線心齋橋",
+        "route": "Harborland → 阪神神戶三宮 → 大阪難波 → 飯店",
+        "eta": "走到三宮約 20–25 分；快速急行約 42 分",
+        "price": "阪神回程 ¥420／人；兩人來回交通含地下鐵約 ¥2,520",
+        "description": "平日往難波的快速急行從阪神神戶三宮發車，約 20 分一班。不要在元町等這班車。難波再步行回飯店。",
+        "place": "阪神 神戸三宮駅",
+        "transit": "Harborland → 阪神神戶三宮 → 大阪難波 → 飯店",
         "booking": "—",
         "note": "—",
         "status": "planned"
@@ -2664,22 +2783,22 @@ const itinerary = [
   {
     "id": "d6",
     "date": "1/5（二）",
-    "title": "難波半日與回台",
-    "summary": "從哈頓退房寄行李，逛難波八阪、電電城和道具屋筋；午餐後取行李，搭南海至關西 T1。",
+    "title": "大阪城半日與回台",
+    "summary": "哈頓退房寄行李，上午大阪城天守與大阪城公園，13:45 前取行李，搭南海 Rapi:t 到關西 T1。",
     "stats": [
+      "09:00 退房寄行李",
       "13:45 前取行李",
-      "15:05 Rapi:t",
-      "IT213 18:55"
+      "15:05 Rapi:t"
     ],
     "stops": [
       {
-        "time": "09:30",
+        "time": "09:00",
         "title": "哈頓飯店退房、寄行李",
         "category": "transport",
         "route": "飯店櫃檯",
         "eta": "最晚 11:00 退房",
         "price": "住宿依訂單",
-        "description": "退房當日可寄放，下午取件。",
+        "description": "退房後寄放行李。從心齋橋站搭地鐵去大阪城。",
         "place": "Hearton Hotel Shinsaibashi Nagahoridori",
         "transit": "飯店櫃檯",
         "booking": "—",
@@ -2687,59 +2806,59 @@ const itinerary = [
         "status": "verified"
       },
       {
-        "time": "10:00",
-        "title": "難波八阪神社｜獅子殿",
-        "category": "heritage",
-        "status": "planned",
-        "description": "先逛市區的獅子舞台，保留約 20–30 分拍照。",
-        "route": "哈頓飯店 → 難波八阪神社",
-        "eta": "步行約 25–30 分",
-        "price": "免費",
-        "transit": "從飯店往南步行，穿過難波站一帶，至難波八阪神社正門。",
-        "place": "難波八阪神社",
+        "time": "09:30",
+        "title": "心齋橋 → 谷町四丁目 → 大阪城",
+        "category": "transport",
+        "route": "心齋橋 M19 → 本町 M18／C16 → 谷町四丁目 C18 → 大手門",
+        "eta": "含地鐵和步行約 35–50 分",
+        "price": "約 ¥240／人",
+        "description": "心齋橋站搭御堂筋線到本町，轉中央線到谷町四丁目，再走大手門進城。",
+        "place": "大阪城",
+        "transit": "Suica 刷。",
         "booking": "—",
-        "note": "—"
+        "note": "—",
+        "status": "planned"
       },
       {
-        "time": "10:45",
-        "title": "日本橋電電城",
-        "category": "shopping",
-        "status": "planned",
-        "description": "逛模型、遊戲與中古公仔店，挑有興趣的店進去，部分商家約 11:00 才開。",
-        "route": "八阪神社 → 日本橋電電城",
-        "eta": "步行約 12–18 分；停留 35–50 分",
-        "price": "街區免費，購物另計",
-        "transit": "從神社向東經難波中一帶，往日本橋筋／電電城方向步行。",
-        "place": "日本橋でんでんタウン",
-        "booking": "—",
-        "note": "—"
+        "time": "10:15",
+        "title": "大阪城天守閣",
+        "category": "heritage",
+        "route": "大手門 → 天守閣",
+        "eta": "天守留 60–80 分",
+        "price": "天守＋石垣館單買 ¥1,200／人（舊資料）",
+        "description": "Harden 必去。1/5 天守閣應已開（舊筆記：1/2 起開放，出發前核對）。",
+        "place": "大阪城天守閣",
+        "transit": "—",
+        "booking": "現場購票。",
+        "note": "Harden 必去。",
+        "status": "needs"
       },
       {
         "time": "11:45",
-        "title": "千日前道具屋筋",
-        "category": "shopping",
-        "status": "planned",
-        "description": "看日本食器、廚具和食品模型。",
-        "route": "電電城 → 千日前道具屋筋",
-        "eta": "步行約 5–10 分；逛約 25–35 分",
-        "price": "街區免費，購物另計",
-        "transit": "電電城沿日本橋筋北行，到難波千日前後轉入有拱廊的千日前道具屋筋。",
-        "place": "千日前道具屋筋商店街",
+        "title": "大阪城公園散步",
+        "category": "heritage",
+        "route": "天守閣 → 城公園外圍",
+        "eta": "約 45–60 分",
+        "price": "免費",
+        "description": "你的必去。走護城河與石垣，簡單散步。",
+        "place": "大阪城公園",
+        "transit": "—",
         "booking": "—",
-        "note": "—"
+        "note": "你的必去。",
+        "status": "planned"
       },
       {
-        "time": "12:15",
-        "title": "楽洛亭燒肉 → 回飯店取行李",
+        "time": "12:45",
+        "title": "午餐 → 回飯店取行李",
         "category": "food",
-        "route": "道具屋筋 → 楽洛亭本店 → 哈頓飯店",
-        "eta": "午餐後回飯店步行約 18–25 分",
-        "price": "A 套餐參考 ¥1,430／人",
-        "description": "吃完步行回心齋橋，13:45 前取行李。",
-        "place": "楽洛亭 本店",
-        "transit": "道具屋筋 → 楽洛亭本店 → 哈頓飯店",
+        "route": "谷町四丁目 → 心齋橋 → 飯店",
+        "eta": "含午餐與地鐵約 60–75 分",
+        "price": "午餐約 ¥1,500–3,000／兩人",
+        "description": "午餐簡單吃，13:45 前取行李。",
+        "place": "Hearton Hotel Shinsaibashi Nagahoridori",
+        "transit": "—",
         "booking": "—",
-        "note": "年末年始營業先電詢 06-6643-6045。",
+        "note": "—",
         "status": "planned"
       },
       {
@@ -2799,6 +2918,15 @@ const routeCards = [
     "link": "關西機場接駁"
   },
   {
+    "title": "12/31｜中之島、堀江、美國村、道頓堀",
+    "price": "地鐵約 ¥190／人，其餘步行",
+    "route": "四ツ橋 → 肥後橋 → 中之島 → 四つ橋線回四ツ橋 → 堀江 → 美國村 → 心齋橋筋 → 道頓堀 → 哈頓飯店。",
+    "eta": "中之島往返地鐵約 10–15 分；堀江到美國村步行約 10–15 分；美國村到道頓堀約 10–15 分（皆為推論）。",
+    "note": "各店 12/31 營業時間未查；室外景點不受影響。",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A0%93%E5%A0%80",
+    "link": "道頓堀地圖"
+  },
+  {
     "title": "12/31、1/1｜哈頓飯店 ↔ USJ",
     "price": "阪神＋JR 單程約 ¥400／人",
     "route": "步行 15–20 分至阪神大阪難波，搭至西九条，出阪神閘再刷入 JR 夢咲線；Universal City 出口步行至園區。",
@@ -2808,38 +2936,38 @@ const routeCards = [
     "link": "JR 跨年公告"
   },
   {
-    "title": "1/2｜大阪難波 ↔ 神戶",
-    "price": "阪神往返約 ¥1,680／兩人",
-    "route": "步行至阪神大阪難波 → 快速急行至神戶三宮；回程從元町依列車轉三宮，再搭往難波方向快速急行。",
-    "eta": "單程鐵路約 40–55 分；含步行、候車約 60–80 分。",
-    "note": "Suica／ICOCA 可用；北野上坡，其他景點一路往海側走。",
-    "url": "https://hanshin.co.jp/global/en/timetable_gare/",
-    "link": "阪神運賃與時刻"
-  },
-  {
-    "title": "1/3｜大阪周遊卡",
-    "price": "含當日 Osaka Metro 車資",
-    "route": "心齋橋 → 本町轉中央線 → 大阪城 → 東梅田／梅田藍天大樓 → 天王寺／HARUKAS 300 → 新世界。",
-    "eta": "回程動物園前 → 心齋橋，含步行約 20–30 分。",
-    "note": "乘車掃周遊卡 QR；藍天大樓安排 15:00 前入場。HARUKAS 300 另購。",
-    "url": "https://osaka-amazing-pass.com/en/service_free.html",
-    "link": "周遊卡涵蓋景點"
-  },
-  {
-    "title": "1/4｜伏見稻荷、清水寺、嵐山",
-    "price": "主線單段刷卡，兩人交通暫抓 ¥4,100",
-    "route": "心齋橋 → 淀屋橋轉京阪 → 丹波橋 → 伏見稻荷 → 祇園。清水寺下山搭 206 到京都站，轉 JR 嵯峨野線。回程阪急嵐山經桂轉大阪梅田。",
-    "eta": "飯店到伏見約 75–95 分；清水寺到嵐山約 60–85 分；嵐山回心齋橋約 75–90 分。",
-    "note": "已有京阪一日券可用在京阪段；阪急、JR、巴士與大阪地鐵另刷 Suica。",
+    "title": "1/2｜京都東線和服日 → 梅田",
+    "price": "京阪＋巴士＋阪急＋地鐵暫估 ¥4,800–5,500／兩人",
+    "route": "心齋橋 → 淀屋橋轉京阪 → 伏見稻荷 → 清水五条／祇園 → 租和服 → 清水寺 → 花見小路 → 哲學之道 → 銀閣寺 → 還和服 → 阪急河原町 → 大阪梅田 → 藍天大樓 → 御堂筋線回心齋橋。",
+    "eta": "去程約 75–95 分；銀閣寺回祇園約 30–40 分；河原町到梅田約 45 分（推論）。",
+    "note": "和服 17:45 前還；穿和服走哲學之道要搭車去南端。梅田夜景只在年始營業時加入。",
     "url": "https://www2.city.kyoto.lg.jp/kotsu/busdia/hyperdia/12430005.htm",
     "link": "五条坂 206 官方時刻"
   },
   {
-    "title": "1/5｜哈頓飯店 → 關西 T1",
-    "price": "地鐵＋Rapi:t 數位約 ¥1,600／人",
+    "title": "1/3｜京都西線 → 天王寺",
+    "price": "JR＋京福＋地鐵暫估 ¥5,000–6,500／兩人",
+    "route": "心齋橋 → 梅田 → JR 京都 → 205 巴士金閣寺 → 嵐山 → JR 京都 → 大阪 → 天王寺 → 御堂筋線回心齋橋。",
+    "eta": "去程約 2 小時；金閣寺到嵐山約 60–80 分；嵐山到天王寺約 90 分（皆為推論）。",
+    "note": "路線未逐段驗證；出發前用乘換案內核對。",
+    "url": "https://www.abenoharukas-300.jp/observatory/price.html",
+    "link": "HARUKAS 官方票價"
+  },
+  {
+    "title": "1/4｜大阪難波 ↔ 神戶布引與港邊",
+    "price": "阪神往返 ¥1,680＋神戶地下鐵 ¥840，兩人約 ¥2,520",
+    "route": "阪神大阪難波 → 神戶三宮 → 地下鐵新神戶 → 布引；回程新神戶 → 三宮，傍晚從 Harborland 走回阪神神戶三宮，搭往難波快速急行。",
+    "eta": "飯店到布引山麓約 80–95 分；回程含步行約 70–85 分。",
+    "note": "Suica／ICOCA 可用。平日往難波快速急行從神戶三宮發車，元町不停這班車。",
+    "url": "https://hanshin.co.jp/global/en/timetable_gare/",
+    "link": "阪神運賃與時刻"
+  },
+  {
+    "title": "1/5｜哈頓 → 大阪城 → 關西 T1",
+    "price": "地鐵暫估＋Rapi:t 數位約 ¥2,080／人",
     "route": "四ツ橋 Y14 → Metro なんば Y15 → 南海難波 3F → 關西空港站 → T1 4F。",
     "eta": "飯店至南海月台預留 20–30 分；Rapi:t 車程約 36–37 分。",
-    "note": "14:00 飯店出發，15:05 Rapi:t 為主、15:35 備案。",
+    "note": "大阪城半日後 13:45 前取行李，14:00 飯店出發，15:05 Rapi:t 為主、15:35 備案。",
     "url": "https://www.nankai.co.jp/traffic/station/namba.html",
     "link": "南海難波站構內圖"
   },
@@ -2848,7 +2976,7 @@ const routeCards = [
     "price": "每人一張卡",
     "route": "南海空港急行、Osaka Metro、阪神、JR、阪急、京阪一般票可刷。",
     "eta": "鐵路各家進出站分別感應。",
-    "note": "南海 Rapi:t 數位整套票及大阪周遊卡依票面掃 QR。",
+    "note": "南海 Rapi:t 數位整套票依票面掃 QR。",
     "url": "https://www.westjr.co.jp/global/en/howto/icoca/area/",
     "link": "JR 西日本 IC 適用區"
   }
@@ -2880,26 +3008,34 @@ const ticketCards = [
     "url": "https://www.nankai.co.jp/en_railway/ticket/rapit"
   },
   {
-    "label": "1/3｜15:00 前",
+    "label": "1/2｜傍晚夜景",
     "title": "梅田藍天大樓空中庭園",
-    "price": "大阪周遊卡 15:00 前入場；一般 ¥2,000／成人",
-    "body": "安排 13:10 到。15:00 後憑卡九折（兩人約 ¥3,600），出發前看年節公告。",
-    "url": "https://osaka-amazing-pass.com/service_free.html",
-    "link": "大阪周遊卡適用規則"
+    "price": "一般 ¥2,000／成人（不使用周遊卡）",
+    "body": "京都東線結束後約 19:15 到。官網平常營業 9:30–22:30（22:00 停止入場），年始營業待確認。",
+    "url": "https://www.skybldg.co.jp/",
+    "link": "梅田藍天大樓官網"
   },
   {
-    "label": "1/4｜現場",
-    "title": "清水寺與天龍寺庭園",
-    "price": "各 ¥500／成人",
-    "body": "現場售票；天龍寺庭園 16:50 最後受理。晚到嵐山先走竹林和渡月橋。",
+    "label": "1/2–1/3｜現場",
+    "title": "金閣寺、天龍寺、清水寺、銀閣寺",
+    "price": "金閣寺 ¥500、天龍寺庭園 ¥500、清水寺 ¥500、銀閣寺 ¥1,000／成人",
+    "body": "皆現場購票。金閣寺 9:00–17:00，銀閣寺冬季 9:00–16:30，天龍寺庭園 16:50 最後受理。",
     "url": "https://www.tenryuji.com/cn/visit/index.html",
     "link": "天龍寺官網"
   },
   {
-    "label": "1/3｜電子 QR",
-    "title": "大阪周遊卡一日券",
+    "label": "1/2｜需預約",
+    "title": "和服雙人方案",
+    "price": "約 ¥7,600–13,000／兩人",
+    "body": "清水寺／祇園一帶。Kyokomachi 年節每日 9:00–18:00 營業；Tekuteku 清水寺店 1/1–1/3 開；Gion Kimono CASA 休到 1/4。需預約並確認 1/2 營業。",
+    "url": "https://www.kyokomachi-kimono.com/e/sightseeing/january/",
+    "link": "Kyokomachi 年節資訊"
+  },
+  {
+    "label": "待確認",
+    "title": "大阪周遊卡一日券（是否還需要）",
     "price": "¥3,500／成人，兩人 ¥7,000",
-    "body": "從 SURUTTO QRtto 購買。1/3 進第一個地鐵閘口前啟用並掃 QR；含大阪城天守與石垣館、HEP FIVE 摩天輪、通天閣一般展望台。通天閣到現場先換入場時段。 梅田藍天大樓空中庭園安排 15:00 前驗票。",
+    "body": "新版排法大阪城移到 1/5、通天閣拿掉，周遊卡可能不划算，買前先重算。",
     "link": "買大阪周遊卡",
     "url": "https://app.surutto-qrtto.com/tabs/home/merchandises?affiliate-id=HP1&keyword=OSAKA+AMAZING+PASS"
   },
@@ -2912,7 +3048,15 @@ const ticketCards = [
     "url": "https://www.abenoharukas-300.jp/observatory/price.html"
   },
   {
-    "label": "1/2｜可選",
+    "label": "1/4｜必排",
+    "title": "布引香草園纜車",
+    "price": "往返含入園 ¥2,500／人，兩人 ¥5,000",
+    "body": "冬季 09:30 起，上山末班 16:45、下山末班 17:15。山上咖啡 10:30–16:30。強風會停駛。2027 年檢修休園從 1/22 開始。",
+    "url": "https://www.kobeherb.com/infomation/hours_fare/",
+    "link": "布引官方票價與時間"
+  },
+  {
+    "label": "1/4｜可選",
     "title": "神戶港塔",
     "price": "展望樓層 ¥1,000／人，含頂樓 ¥1,200／人",
     "body": "指定入場時段；現場有餘額才售票。戶外港景免費。",
@@ -2952,8 +3096,8 @@ const budgetDays = [
     "date": "12/31",
     "place": "環球跨年",
     "transit": [
-      3120,
-      3120
+      4100,
+      4100
     ],
     "entry": 0,
     "pass": "環球 NT$9,410／兩人",
@@ -2961,7 +3105,7 @@ const budgetDays = [
       5500,
       10000
     ],
-    "detail": "南海空港急行＋大阪地鐵＋阪神／JR 去程；夜間回飯店另計。環球套票金額只列這天。 梅田藍天大樓排在 1/3。"
+    "detail": "南海空港急行＋大阪地鐵（含白天中之島往返）＋阪神／JR 去程；夜間回飯店另計。環球套票金額只列這天。"
   },
   {
     "date": "1/1",
@@ -2980,72 +3124,72 @@ const budgetDays = [
   },
   {
     "date": "1/2",
-    "place": "神戶",
+    "place": "京都東線＋梅田夜景",
     "transit": [
-      1680,
-      1680
+      4800,
+      5500
     ],
-    "entry": 0,
-    "food": [
-      6500,
-      10500
-    ],
-    "detail": "阪神往返約 ¥1,680／兩人。主線街區與港邊步道免費；異人館、神戶港塔自選。"
-  },
-  {
-    "date": "1/3",
-    "place": "大阪周遊卡",
-    "transit": [
-      0,
-      0
-    ],
-    "entry": 10960,
-    "food": [
-      6500,
-      9000
-    ],
-    "detail": "周遊卡 ¥7,000 含地鐵、大阪城、15:00 前梅田藍天大樓和通天閣一般展望台；HARUKAS 前售 ¥3,960。"
-  },
-  {
-    "date": "1/4",
-    "place": "京都一日遊",
-    "transit": [
-      4100,
-      4100
-    ],
-    "entry": 2000,
+    "entry": 17000,
     "food": [
       6000,
       10000
     ],
-    "detail": "地鐵、京阪、京都市巴士、JR 及阪急暫估。清水寺與天龍寺各 ¥1,000／兩人。"
+    "detail": "京阪、巴士、阪急與地鐵暫估。清水寺 ¥1,000＋銀閣寺 ¥2,000＋藍天大樓 ¥4,000／兩人，和服雙人暫估 ¥10,000（¥7,600–13,000）。"
+  },
+  {
+    "date": "1/3",
+    "place": "京都西線＋HARUKAS",
+    "transit": [
+      5000,
+      6500
+    ],
+    "entry": 5960,
+    "food": [
+      6500,
+      10000
+    ],
+    "detail": "JR、京福、地鐵暫估 ¥5,000–6,500／兩人。金閣寺與天龍寺庭園各 ¥500×2＝¥2,000，HARUKAS 前售 ¥3,960。"
+  },
+  {
+    "date": "1/4",
+    "place": "神戶",
+    "transit": [
+      2520,
+      2520
+    ],
+    "entry": 5000,
+    "food": [
+      6500,
+      10500
+    ],
+    "detail": "阪神往返 ¥1,680＋神戶地下鐵 ¥840，兩人約 ¥2,520。布引往返含入園兩人 ¥5,000。港邊步道免費；神戶港塔自選。山上咖啡另計。"
   },
   {
     "date": "1/5",
-    "place": "難波・關西機場",
+    "place": "大阪城・關西機場",
     "transit": [
-      3200,
-      3200
+      4200,
+      4200
     ],
-    "entry": 0,
+    "entry": 2400,
     "food": [
-      3180,
-      6500
+      3000,
+      6000
     ],
-    "detail": "兩人地鐵 ¥380＋Rapi:t 數位票 ¥2,820。"
+    "detail": "地鐵去大阪城往返與回飯店暫估，南海地鐵 ¥380＋Rapi:t 數位票 ¥2,820。大阪城天守＋石垣館 ¥1,200×2。"
   }
 ];
 
 const foodList = [
   {
-    "title": "12/31｜黑門市場早餐",
-    "note": "海鮮熟食或早餐，兩人抓 ¥2,000–4,000。年末各攤各自營業。",
-    "place": "黒門市場"
+    "title": "12/31｜道頓堀午餐",
+    "note": "章魚燒或大阪燒擇一，不必排名店；人潮多就改在堀江吃簡單的。",
+    "place": "道頓堀 大阪"
   },
   {
-    "title": "12/31｜心齋橋 PARCO B2F",
-    "note": "霓虹食堂街的烏龍麵、定食和大阪燒。兩人午餐抓 ¥1,500–2,500。",
-    "place": "心斎橋PARCO"
+    "title": "12/31｜堀江、美國村咖啡輕食",
+    "note": "小店 11:00 前後才開；不重視吃，咖啡加點心即可。",
+    "place": "堀江 大阪"
   },
   {
     "title": "12/31、1/1｜USJ／CityWalk",
@@ -3053,24 +3197,24 @@ const foodList = [
     "place": "Universal CityWalk Osaka"
   },
   {
-    "title": "1/2｜神戶牛或南京町小吃",
-    "note": "有預算可約三宮神戶牛鐵板午餐；想壓預算就吃南京町豬肉包、小食，晚餐到 Harborland。",
-    "place": "南京町 神戸"
-  },
-  {
-    "title": "1/3｜梅田蔥燒、八重勝串炸",
-    "note": "中午吃牛筋蔥燒；晚餐八重勝抓 ¥4,000–6,000／兩人，年始電話 06-6643-6332。",
-    "place": "八重勝 大阪"
-  },
-  {
-    "title": "1/4｜祇園快午餐、嵐山和菓子",
-    "note": "祇園吃蕎麥麵或定食，避免長候位。嵐山可加和菓子，晚餐回心齋橋。",
+    "title": "1/2｜祇園簡單午餐",
+    "note": "祇園或八坂神社附近吃蕎麥麵、定食，避免長候位；年節不少小餐廳 1/4 前休。",
     "place": "祇園 京都"
   },
   {
-    "title": "1/5｜楽洛亭本店燒肉",
-    "note": "A 套餐參考 ¥1,430／人；年末年始出發前先問 06-6643-6045。",
-    "place": "楽洛亭 本店"
+    "title": "1/3｜嵐山午餐、阿倍野晚餐",
+    "note": "嵐山吃簡單午餐或和菓子，晚餐在天王寺／阿倍野。",
+    "place": "嵐山 京都"
+  },
+  {
+    "title": "1/4｜布引咖啡、三宮午餐",
+    "note": "山上先坐咖啡廳。午餐回三宮：想吃神戶牛先預約，想省預算就吃定食或南京町小食。晚餐到 Harborland。",
+    "place": "神戸布引ハーブ園"
+  },
+  {
+    "title": "1/5｜大阪城附近簡單午餐",
+    "note": "大阪城看完在谷町四丁目附近吃簡餐，13:45 前回飯店取行李。",
+    "place": "大阪城公園"
   }
 ];
 
@@ -3084,20 +3228,36 @@ const nightList = [
     "note": "看完回飯店休息。JR 臨時列車約至 03:00；末段可搭計程車。"
   },
   {
-    "title": "1/3｜道頓堀水上觀光船",
-    "type": "有位再加碼",
-    "hours": "按公告船班",
-    "price": "周遊卡使用方式依官網",
-    "route": "難波下車，走到太左衛門橋碼頭先確認船位。",
-    "note": "難波下車前先查周遊卡是否還有船位；自費搭船 ¥2,000／人，另計。"
+    "title": "1/2｜梅田藍天大樓夜景",
+    "type": "年始營業待確認",
+    "hours": "平常 9:30–22:30（22:00 停止入場）",
+    "price": "¥2,000／人；HEP 摩天輪另計",
+    "route": "阪急河原町 → 大阪梅田 → 步行 15–20 分",
+    "note": "京都東線結束後 19:15 到；沒開就改在梅田吃晚餐後回飯店。"
   },
   {
-    "title": "1/2｜神戶 Harborland 港景",
+    "title": "1/3｜HARUKAS 300 日落夜景",
+    "type": "Harden 必去",
+    "hours": "日落約 16:59",
+    "price": "前售 ¥1,980／人",
+    "route": "天王寺站 → HARUKAS 16F",
+    "note": "嵐山離開後 15:45 左右到；最晚 1/2 預購。"
+  },
+  {
+    "title": "1/4｜神戶 Harborland 港景",
     "type": "MOSAIC",
     "hours": "傍晚起",
     "price": "戶外免費",
     "route": "美利堅公園沿海步行約 15–20 分",
-    "note": "看港塔入夜，再走到阪神元町乘車回大阪。"
+    "note": "看港塔入夜，再走回阪神神戶三宮，搭往難波的快速急行。"
+  },
+  {
+    "title": "有空檔再加｜道頓堀水上觀光船",
+    "type": "有位再加碼",
+    "hours": "按公告船班",
+    "price": "自費約 ¥2,000／人",
+    "route": "難波下車，走到太左衛門橋碼頭先確認船位。",
+    "note": "新版排法晚上已排滿，只有 12/31 白天或其他空檔再考慮。"
   }
 ];
 
@@ -3125,12 +3285,17 @@ const checklistItems = [
   {
     "id": "check-holiday",
     "title": "複核年末門市及跨年返程",
-    "detail": "確認 GU／UNIQLO 12/31 營業；12/21 左右用 WESTER 查 JR 跨年臨時班表。"
+    "detail": "確認 12/31 中之島、堀江、美國村、道頓堀營業；12/21 左右用 WESTER 查 JR 跨年臨時班表。"
   },
   {
     "id": "osaka-pass",
-    "title": "1/3 大阪周遊卡、HARUKAS 300",
-    "detail": "周遊卡進第一班地鐵前啟用。HARUKAS 最晚 1/2 買前售。 梅田藍天大樓 15:00 前到。"
+    "title": "1/3 HARUKAS 300 前售、是否還買大阪周遊卡",
+    "detail": "HARUKAS 最晚 1/2 買前售。新版排法周遊卡可能不划算，買前重算。"
+  },
+  {
+    "id": "kimono",
+    "title": "預約 1/2 和服雙人方案",
+    "detail": "清水寺／祇園一帶。Kyokomachi 年節每日營業 9:00–18:00；預約並確認歸還時間（17:45 前還）。"
   },
   {
     "id": "tiger",
@@ -3145,7 +3310,7 @@ const checklistItems = [
   {
     "id": "kyoto-kobe-routes",
     "title": "神戶與京都車資",
-    "detail": "神戶用阪神直達；京都回程走阪急，出發前查看 206 公車與年節班表。"
+    "detail": "神戶 1/4：阪神到三宮，再轉地下鐵去新神戶上布引；回程從阪神神戶三宮搭快速急行。京都分兩天，出發前查 205 與京福時刻。"
   }
 ];
 
@@ -3304,10 +3469,26 @@ const researchSources = [
   },
   {
     "type": "官方",
+    "title": "布引香草園官方時間與票價",
+    "url": "https://www.kobeherb.com/infomation/hours_fare/",
+    "takeaways": [
+      "冬季往返 ¥2,500、上山末班 16:45、下山末班 17:15"
+    ]
+  },
+  {
+    "type": "官方",
+    "title": "布引香草園交通",
+    "url": "https://www.kobeherb.com/access/",
+    "takeaways": [
+      "新神戶站步行約 5 分到山麓站，纜車約 10 分"
+    ]
+  },
+  {
+    "type": "官方",
     "title": "神戶市官方一日遊",
     "url": "https://www.feel-kobe.jp/model_course/modelcourse_01/",
     "takeaways": [
-      "北野、南京町、美利堅公園及 Harborland"
+      "南京町、美利堅公園及 Harborland"
     ]
   },
   {
@@ -3418,20 +3599,20 @@ const calendarReminders = [
   },
   {
     "id": "kobe",
-    "title": "神戶一日遊",
-    "start": "20270102T090000",
-    "end": "20270102T184500",
-    "location": "阪神大阪難波 → 神戶三宮",
-    "description": "北野、南京町、美利堅公園、Harborland。",
+    "title": "神戶布引與港邊",
+    "start": "20270104T090000",
+    "end": "20270104T193000",
+    "location": "阪神大阪難波 → 新神戶 → 布引香草園",
+    "description": "布引纜車與山上咖啡，午餐後走南京町、美利堅公園、Harborland。",
     "alarms": [
       30
     ]
   },
   {
     "id": "harukas",
-    "title": "最晚購買 HARUKAS 300 前售",
-    "start": "20270102T200000",
-    "end": "20270102T203000",
+    "title": "最晚購買 HARUKAS 300 前售（最晚 1/2）",
+    "start": "20261230T200000",
+    "end": "20261230T203000",
     "location": "線上",
     "description": "供 1/3 使用。",
     "alarms": [
@@ -3439,23 +3620,34 @@ const calendarReminders = [
     ]
   },
   {
-    "id": "pass-start",
-    "title": "1/3 啟用 Osaka Amazing Pass",
-    "start": "20270103T093000",
-    "end": "20270103T100000",
-    "location": "大阪",
-    "description": "1/3 出發搭第一班地鐵前啟用，以 QR 進出站。",
+    "id": "kyoto-west",
+    "title": "京都西線：金閣寺＋嵐山",
+    "start": "20270103T064500",
+    "end": "20270103T140000",
+    "location": "京都",
+    "description": "金閣寺 9:00 開，嵐山 14:00 前離開趕 HARUKAS。",
     "alarms": [
-      15
+      30
     ]
   },
   {
     "id": "harukas-visit",
     "title": "1/3 HARUKAS 300 傍晚景色",
-    "start": "20270103T153000",
-    "end": "20270103T170000",
+    "start": "20270103T154500",
+    "end": "20270103T173000",
     "location": "あべのハルカス 300",
     "description": "日落約 16:59；無置物櫃。",
+    "alarms": [
+      30
+    ]
+  },
+  {
+    "id": "osaka-castle",
+    "title": "1/5 大阪城天守閣",
+    "start": "20270105T093000",
+    "end": "20270105T134500",
+    "location": "大阪城",
+    "description": "13:45 前取行李。",
     "alarms": [
       30
     ]
@@ -3507,11 +3699,11 @@ const calendarReminders = [
   },
   {
     "id": "kyoto",
-    "title": "京都一日遊",
-    "start": "20270104T080000",
-    "end": "20270104T171500",
+    "title": "京都東線和服日＋梅田夜景",
+    "start": "20270102T054500",
+    "end": "20270102T220000",
     "location": "京都",
-    "description": "伏見稻荷本殿、祇園、清水寺、嵐山，13:15 離開清水寺。",
+    "description": "伏見稻荷、和服、清水寺、祇園花見小路、哲學之道、銀閣寺；17:45 前還和服，晚上梅田藍天大樓夜景。",
     "alarms": [
       30
     ]
@@ -3719,9 +3911,9 @@ function renderBudgetGrid() {
   elements.budgetGrid.innerHTML =
     '<h3 class="budget-heading">已知票券與兩人交通預估</h3><div class="budget-grid">'+
     card("環球門票＋快速通關",pkg,"每人 NT$4,705，兩人共 NT$9,410。"+pkgScope+" 費用在 12/31 計一次。",true)+
-    card("車票｜兩人",priceRange(transit),"依六天主路線估算；跨年散場交通另計，1/3 地鐵已含在大阪周遊卡。")+
-    card("其餘門票與周遊卡｜兩人",yen(entries),"大阪周遊卡與 HARUKAS 前售 ¥10,960，含 15:00 前的梅田藍天大樓；清水寺與天龍寺庭園共 ¥2,000。")+
-    card("兩人預算小計｜餐費另計",priceRange(localSubtotal)+" ＋ "+pkg,"包含車票、其他門票與大阪周遊卡，以及兩人的環球門票與快速通關。機票、託運及住宿尚待填入。",true)+
+    card("車票｜兩人",priceRange(transit),"依六天主路線暫估；跨年散場交通另計，新版排法不含大阪周遊卡。")+
+    card("其餘門票與和服｜兩人",yen(entries),"藍天大樓 ¥4,000、HARUKAS 前售 ¥3,960、金閣寺／天龍寺／清水寺／銀閣寺合計 ¥5,000、布引 ¥5,000、大阪城 ¥2,400、和服雙人暫估 ¥10,000。")+
+    card("兩人預算小計｜餐費另計",priceRange(localSubtotal)+" ＋ "+pkg,"包含車票、其他門票與和服暫估，以及兩人的環球門票與快速通關。機票、託運及住宿尚待填入。",true)+
     card("往返機票與 20 kg 託運","待填","樂桃 MM030 與虎航 IT213，兩段各一件 20 kg 以訂單金額為準。")+
     card("哈頓飯店五晚雙床","待填","兩人一間、兩張單人床。以住宿訂單列出的含稅房價為準。")+
     '</div><h3 class="budget-heading">餐費另抓</h3><div class="budget-grid">'+
@@ -3732,7 +3924,7 @@ function renderBudgetGrid() {
       '</dd></div><div><dt>門票</dt><dd>'+(day.pass||yen(day.entry))+
       '</dd></div><div><dt>餐費估算</dt><dd>'+priceRange(day.food)+
       '</dd></div></dl><p>'+day.detail+'</p></article>').join("")+
-    '</div><p class="budget-options">跨年散場交通、神戶各館、梅田藍天大樓逾時費用、自費夜船、購物與可能另收的住宿稅另計。機票、託運與住宿以訂單金額補入後，再結算全程總額。</p>';
+    '</div><p class="budget-options">跨年散場交通、神戶港塔、梅田藍天大樓逾時費用、自費夜船、購物與可能另收的住宿稅另計。機票、託運與住宿以訂單金額補入後，再結算全程總額。</p>';
 }
 
 function renderFoodGrid() {
